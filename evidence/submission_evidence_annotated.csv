@@ -1,0 +1,101 @@
+rank,gene,open_targets_ibd_rank,ibd_approved_drug_target,in_ibd_trial_table,tractability_small_molecule,tractability_antibody,orphanet_disease_gene,depmap_essential,safety_liability
+1,TNF,14,True,True,,Approved Drug,True,False,regulation of gene expression|Toxic liver disease|chance of 
+2,IL23A,15,True,True,,Approved Drug,False,False,
+3,IL12B,6,True,True,,Approved Drug,True,False,
+4,JAK3,11,True,True,Approved Drug,,True,False,
+5,JAK2,7,True,True,Approved Drug,,True,False,regulation of catalytic activity|heart disease
+6,TYK2,9,True,True,Approved Drug,,True,False,
+7,ITGA4,8,True,True,Advanced Clinical,Approved Drug,False,False,
+8,JAK1,28,True,True,Approved Drug,,False,False,
+9,S1PR5,31,True,True,Approved Drug,,False,False,
+10,ITGB7,18,True,True,Advanced Clinical,Approved Drug,False,False,
+11,S1PR1,26,True,True,Approved Drug,,False,False,
+12,S1PR4,41,True,True,Approved Drug,,False,False,
+13,PPARG,17,True,True,Approved Drug,,True,False,regulation of transcription factor activity|protein stabiliz
+14,ALOX5,22,True,True,Approved Drug,,False,False,
+15,ITGB1,37,True,True,Advanced Clinical,Advanced Clinical,False,False,
+16,NR3C1,19,True,True,Approved Drug,,True,False,regulation of steroid biosynthetic process|regulation of ste
+17,TNFSF15,30,False,True,,,True,False,
+18,CD3E,327,False,True,,Approved Drug,True,False,
+19,SMAD7,158,False,True,,,True,False,
+20,TLR9,321,False,True,Approved Drug,,False,False,
+21,CCR9,401,False,True,Advanced Clinical,,False,False,
+22,MADCAM1,195,False,True,,Advanced Clinical,False,False,
+23,OSMR,114,False,True,,Advanced Clinical,True,False,
+24,IL1B,,False,True,,Approved Drug,False,False,drug toxicities|peptic ulcer|weight gain
+25,ITGA2,,False,True,,Advanced Clinical,True,False,
+26,NOD2,1,False,False,Approved Drug,,True,False,
+27,IL10RA,2,False,False,,,True,False,
+28,IL10RB,3,False,False,,,True,False,
+29,ADAM17,4,False,False,Advanced Clinical,,True,False,
+30,IL10,5,False,False,,Advanced Clinical,True,False,Drug Hypersensitivity|a hypersensitivity reaction to NSAIDs|
+31,IL23R,10,False,False,,,True,False,Adenoma|paradoxical psoriasiform reactions
+32,EGFR,12,False,False,Approved Drug,Approved Drug,True,False,regulation of catalytic activity|ocular keratitis|interstiti
+33,INAVA,13,False,False,,,False,False,
+34,PTGS2,16,True,True,Approved Drug,,True,False,atherothrombosis|decreased inflammation|decreased mitosis|de
+35,BACH2,20,False,False,,,False,False,
+36,IRF5,21,False,False,,,True,False,
+37,PTGS1,23,True,True,Approved Drug,,True,False,dyspepsia|gastric bleeding|pulmonary bleeding|renal dysfunct
+38,IL21,24,False,False,,,True,False,
+39,IL12A,25,True,True,,,True,False,anemia
+40,GPR35,27,False,False,,,True,False,
+41,PPAT,29,True,True,Approved Drug,,False,True,
+42,CD40,32,False,False,,Advanced Clinical,True,False,regulation of gene expression
+43,IL37,33,False,False,,,False,False,
+44,SMAD3,34,False,False,,,True,False,
+45,CXCR2,35,False,True,Advanced Clinical,,True,False,
+46,FCGR2A,36,False,False,,,False,False,
+47,MAP3K8,38,False,False,Advanced Clinical,,False,False,
+48,NFKBIA,39,False,False,,,True,False,diarrhea|hepatotoxicity|skin rash
+49,ATG16L1,40,False,False,,,True,False,
+50,PTPN22,42,False,False,,,True,False,
+51,PTPN2,43,False,False,,,True,False,regulation of catalytic activity
+52,IL2RA,44,False,True,,Approved Drug,True,False,
+53,MST1,45,False,False,,,True,False,
+54,ADCY7,46,False,False,,,False,False,
+55,SH2B3,47,False,False,,,,,
+56,NKX2-3,48,False,False,,,False,False,
+57,DLD,49,False,False,,,,,
+58,CD6,50,False,False,,Advanced Clinical,False,False,
+59,LACC1,51,False,False,,,True,False,
+60,HSPA1L,52,False,False,,,,,
+61,PTGER4,53,False,True,Approved Drug,,False,False,gastrointestinal toxicities
+62,NR5A2,54,False,False,,,False,False,
+63,FUT2,55,False,False,,,True,False,alcoholism
+64,FOSL2,56,False,False,,,,,
+65,PRDM1,57,False,False,,,True,False,
+66,NFKB1,58,False,False,Advanced Clinical,,True,False,regulation of transcription factor activity
+67,GPR65,59,False,False,,,False,False,
+68,IRF8,60,False,False,,,True,False,
+69,TRIM22,61,False,False,,,True,False,
+70,CARD9,62,False,False,,,True,False,
+71,RIPK1,63,False,False,Advanced Clinical,,False,False,
+72,PRKCB,64,False,False,Approved Drug,,False,False,hyperglycemia
+73,FOS,65,False,False,,,,,
+74,CARD8,66,False,False,,,,,
+75,SATB2,67,False,False,,,,,
+76,CDKAL1,68,False,False,,,False,False,
+77,PDGFB,69,False,False,,,,,
+78,STAT3,79,False,False,,,True,False,regulation of transcription factor activity
+79,CCL2,87,False,False,,Advanced Clinical,True,False,regulation of gene expression
+80,TGFB1,89,False,False,,Advanced Clinical,True,False,regulation of transcription factor activity|regulation of ge
+81,IRGM,96,False,False,,,True,False,
+82,IFIH1,97,False,False,,,True,False,
+83,XIAP,102,False,False,,,True,False,
+84,IL18R1,105,False,False,,,False,False,
+85,TNFRSF1A,107,False,False,,Phase 1 Clinical,True,False,regulation of transcription factor activity|decreased blood 
+86,IRF1,117,False,False,,,True,False,regulation of transcription factor activity
+87,TNFAIP3,143,False,False,,,True,False,
+88,SLC39A8,151,False,False,,,True,False,alcoholism
+89,NCF4,162,False,False,,,True,False,cardiotoxicity
+90,TRAF3IP2,184,False,False,Advanced Clinical,,True,False,Steven-Johnson Syndrome (SJS) and Toxic Epidermal Necrolysis
+91,PDE4A,186,False,True,Approved Drug,,False,False,regulation of catalytic activity
+92,IL7R,188,False,False,,,True,False,
+93,PDE4B,240,False,True,Approved Drug,,False,False,alcoholism
+94,RIPK2,254,False,False,,,False,False,
+95,ICAM1,260,False,False,,Advanced Clinical,False,False,regulation of transcription factor activity|regulation of ge
+96,CD80,320,False,False,,Advanced Clinical,False,False,
+97,STAT4,330,False,False,,,True,False,
+98,CD86,334,False,False,,,False,False,
+99,IL13,347,False,True,,Approved Drug,False,False,drug toxicity
+100,CD244,429,False,False,,,True,False,
