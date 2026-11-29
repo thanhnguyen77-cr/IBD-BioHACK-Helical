@@ -1,0 +1,858 @@
+gene,role,evidence_type,detail,source,confidence,note
+HLA-DRB1,driver,genetic,HLA-DRB1*01:03 is the strongest HLA allele association in both Crohn disease and ulcerative colitis.,Goyette Nat Genet 2015,high,partD_expansion
+HLA-DPA1,driver,genetic,HLA-DPA1*01:03 independently associated with Crohn disease after conditioning on HLA-DRB1 alleles.,Goyette Nat Genet 2015,high,partD_expansion
+HLA-DQA1,response,genetic,HLA-DQA1*05 carriage increases anti-drug antibody formation against infliximab and adalimumab.,Sazonovs Gastroenterology 2020,high,also_clinical;partD_expansion
+HLA-DQB1,driver,genetic,Class II MHC haplotype associations with ulcerative colitis and Crohn disease in high-density MHC mapping.,Goyette Nat Genet 2015,medium,partD_expansion
+HLA-B,driver,genetic,MHC class I signal in high-density MHC mapping of IBD; class I alleles contribute beyond DRB1.,Goyette Nat Genet 2015,medium,partD_expansion
+HLA-C,driver,genetic,MHC class I contribution to IBD risk identified in high-density MHC mapping.,Goyette Nat Genet 2015,medium,partD_expansion
+HLA-DPB1,driver,genetic,HLA-DP region associated with IBD in MHC fine-mapping; secondary to DRB1 signal.,Goyette Nat Genet 2015,low,partD_expansion
+ADAP1,driver,genetic,East Asian-enriched coding variant implicates ADAP1 as a new IBD gene.,Liu Nat Genet 2023,high,partD_expansion
+GIT2,driver,genetic,East Asian-enriched coding variant implicates GIT2 as a new IBD gene.,Liu Nat Genet 2023,high,partD_expansion
+CIITA,driver,genetic,Novel IBD locus in East Asian Immunochip meta-analysis; master transactivator of MHC class II.,J Crohns Colitis 2018 East Asian Immunochip meta-analysis,high,partD_expansion
+MYO10,driver,genetic,Novel IBD locus identified in East Asian Immunochip meta-analysis.,J Crohns Colitis 2018 East Asian Immunochip meta-analysis,high,partD_expansion
+DENND1B,driver,genetic,Crohn disease susceptibility locus at 1q31 (rs1998598).,Franke Nat Genet 2010,high,partD_expansion
+CPEB4,driver,genetic,Crohn disease susceptibility locus at 5q35 (rs359457).,Franke Nat Genet 2010,high,partD_expansion
+YDJC,driver,genetic,Crohn disease susceptibility locus at 22q11 (rs181359).,Franke Nat Genet 2010,high,partD_expansion
+MTMR3,driver,genetic,Crohn disease susceptibility locus at 22q12 (rs713875).,Franke Nat Genet 2010,high,partD_expansion
+KIF21B,driver,genetic,Crohn disease susceptibility locus at 1q32 (rs7554511).,Franke Nat Genet 2010,high,partD_expansion
+CCDC88B,driver,genetic,Crohn-specific susceptibility locus at 11q13 (rs559928).,Jostins Nature 2012,high,partD_expansion
+ZPBP2,driver,genetic,17q21 IBD locus; risk allele lowers ZPBP2 expression in non-inflamed Crohn ileum.,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4592899/,high,partD_expansion
+GSDMA,driver,genetic,17q21 IBD locus; risk allele raises colonic GSDMA expression.,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4592899/,high,partD_expansion
+LRRC3C,unclear,genetic,Implicated at the 17q21 IBD locus by expression-genotype analysis.,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4592899/,high,partD_expansion
+PNMT,unclear,genetic,Candidate gene within the 17q21 IBD susceptibility locus.,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4592899/,medium,partD_expansion
+SLC22A5,driver,genetic,OCTN2; IBD5 promoter variant with SLC22A4 missense change associated with Crohn disease.,Peltekova Nat Genet 2004,high,partD_expansion
+ITLN1,unclear,genetic,1q23 Crohn disease locus (rs2274910/rs4656940); intelectin-1 in mucosal glycan recognition.,Franke Nat Genet 2010,high,partD_expansion
+LY9,unclear,genetic,Candidate at the 1q23 Crohn locus; in LD with the ITLN1 association signal.,https://pmc.ncbi.nlm.nih.gov/articles/PMC8213764,medium,partD_expansion
+STAT4,driver,genetic,Candidate gene at the 2q32 IBD locus (rs1517352) with STAT1; Th1/Th17 transcription factor.,Jostins Nature 2012,high,partD_expansion
+IRF4,driver,genetic,Crohn-associated locus rs7773324 (IRF4/DUSP22) in trans-ancestry meta-analysis.,Liu Nat Genet 2015,high,partD_expansion
+DUSP22,unclear,genetic,Candidate gene at the IRF4/DUSP22 Crohn disease locus (rs7773324).,Liu Nat Genet 2015,medium,partD_expansion
+IKZF3,driver,genetic,17q21 Crohn locus; replicated in African American cohorts alongside IL23R and NOD2.,https://pmc.ncbi.nlm.nih.gov/articles/PMC4881818,medium,partD_expansion
+RORC,driver,genetic,Intronic variant at RORC among 25 new IBD loci; RORgt inhibitors tested in IBD trials.,de Lange Nat Genet 2017,high,also_clinical;partD_expansion
+CDKAL1,driver,genetic,Identified as a novel ulcerative colitis susceptibility locus at 6p22.,Gastroenterology 2009 S0016-5085(08)01867-2,high,partD_expansion
+MUC19,unclear,genetic,12q12 IBD susceptibility locus spanning MUC19 and LRRK2.,Jostins Nature 2012,medium,partD_expansion
+RUNX3,driver,genetic,Associated with ulcerative colitis; regulates CD8/Th1 differentiation programmes.,Jostins Nature 2012,medium,partD_expansion
+NR5A2,unclear,genetic,Reported Crohn disease susceptibility locus at 1q32 (LRH-1); not verified this session.,,low,partD_expansion
+RTEL1,unclear,genetic,20q13 IBD locus adjacent to TNFRSF6B; not verified this session.,,low,partD_expansion
+PUS10,unclear,genetic,2p16 Crohn disease locus (PUS10/PEX13 region); not verified this session.,,low,partD_expansion
+MANBA,unclear,genetic,4q22 IBD locus near NFKB1; not verified this session.,,low,partD_expansion
+THADA,unclear,genetic,Reported 2p21 IBD susceptibility locus candidate; not verified this session.,,low,partD_expansion
+FASLG,unclear,genetic,1q24 IBD locus region; Fas ligand drives epithelial apoptosis in colitis.,,low,partD_expansion
+IL12RB2,driver,genetic,IL-12-specific receptor chain; reported IBD locus and required for IL-12-driven Th1 responses.,,low,partD_expansion
+NFKBIZ,driver,genetic,Most frequent somatic driver in ulcerative colitis epithelium; loss confers IL-17A apoptosis resistance.,Kakiuchi Nature 2020,high,partD_expansion
+ZC3H12A,driver,genetic,"Regnase-1; somatically mutated in UC epithelium, degrading NFKBIZ and IL17RA transcripts.",Kakiuchi Nature 2020,high,partD_expansion
+TRAF3IP2,driver,genetic,"ACT1 adaptor; recurrently somatically mutated in ulcerative colitis epithelium, dampening IL-17 signalling.",Kakiuchi Nature 2020,high,partD_expansion
+HNRNPF,driver,genetic,Recurrently mutated in ulcerative colitis epithelium under positive clonal selection.,Kakiuchi Nature 2020,high,partD_expansion
+EPCAM,driver,genetic,PROTECTIVE: biallelic loss causes congenital tufting enteropathy with severe infantile diarrhoea.,Sivagnanam Gastroenterology 2008 PMID 18572020,high,partD_expansion
+MYO5B,driver,genetic,PROTECTIVE: loss of function causes microvillus inclusion disease with intractable infantile diarrhoea.,PMID 33976085,high,partD_expansion
+STX3,driver,genetic,PROTECTIVE: recessive loss of function causes variant microvillus inclusion disease.,PMID 33976085,high,partD_expansion
+SPINT2,driver,genetic,PROTECTIVE: loss causes syndromic congenital sodium diarrhoea with enteropathy.,PMID 33976085,high,partD_expansion
+NEUROG3,driver,genetic,PROTECTIVE: loss causes enteric anendocrinosis with malabsorptive diarrhoea.,PMID 33976085,high,partD_expansion
+PCSK1,driver,genetic,PROTECTIVE: PC1/3 deficiency causes congenital malabsorptive diarrhoea and enteropathy.,PMID 33976085,high,partD_expansion
+DGAT1,driver,genetic,PROTECTIVE: null mutations cause congenital diarrhoea with protein-losing enteropathy.,PMID 33976085,high,partD_expansion
+PLVAP,driver,genetic,PROTECTIVE: deficiency reported in protein-losing enteropathy with severe diarrhoea; not verified this session.,,low,partD_expansion
+WNT2B,driver,genetic,PROTECTIVE: biallelic loss reported in congenital intestinal epithelial failure; not verified this session.,,low,partD_expansion
+CARMIL2,driver,genetic,PROTECTIVE: biallelic loss causes VEO-IBD/Crohn-like disease with reduced mucosal CARMIL2.,Sci Rep 2021;11:s41598-021-85399-9,high,partD_expansion
+HPS3,driver,genetic,Granulomatous Crohn-like colitis occurs with HPS3 variants in Hermansky-Pudlak syndrome.,GeneReviews NBK1287,high,partD_expansion
+HPS4,driver,genetic,Granulomatous Crohn-like colitis occurs with HPS4 variants in Hermansky-Pudlak syndrome.,GeneReviews NBK1287,high,partD_expansion
+HPS6,driver,genetic,Granulomatous Crohn-like colitis occurs with HPS6 variants in Hermansky-Pudlak syndrome.,GeneReviews NBK1287,high,partD_expansion
+FERMT1,driver,genetic,PROTECTIVE: Kindler syndrome from FERMT1 loss can present as severe infantile colitis.,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10514736/,high,partD_expansion
+NFKB2,driver,genetic,PROTECTIVE: NFKB2 deficiency reported as a monogenic cause of early-onset IBD.,Children 2025 monogenic IBD cohort,medium,partD_expansion
+DOCK8,driver,genetic,PROTECTIVE: DOCK8 deficiency combined immunodeficiency includes colitis and enteropathy.,Front Immunol 2022;13:1026511,high,partD_expansion
+MALT1,driver,genetic,PROTECTIVE: MALT1 deficiency causes combined immunodeficiency with enteropathy.,Front Immunol 2022;13:1026511,medium,partD_expansion
+ZAP70,driver,genetic,PROTECTIVE: ZAP70 defect causes SCID-spectrum disease with intestinal inflammation.,Front Immunol 2022;13:1026511,high,partD_expansion
+RAG1,driver,genetic,PROTECTIVE: RAG1 deficiency causes SCID with bowel inflammation and enteropathy.,Front Immunol 2022;13:1026511,high,partD_expansion
+RAG2,driver,genetic,PROTECTIVE: RAG2 deficiency causes SCID with bowel inflammation and enteropathy.,Front Immunol 2022;13:1026511,high,partD_expansion
+DCLRE1C,driver,genetic,PROTECTIVE: ARTEMIS deficiency causes SCID with intestinal inflammation.,Front Immunol 2022;13:1026511,high,partD_expansion
+LIG4,driver,genetic,PROTECTIVE: LIG4 deficiency causes combined immunodeficiency with intestinal inflammation.,Front Immunol 2022;13:1026511,high,partD_expansion
+ADA,driver,genetic,PROTECTIVE: adenosine deaminase deficiency causes SCID with enteropathy and colitis.,Front Immunol 2022;13:1026511,high,partD_expansion
+ADA2,driver,genetic,PROTECTIVE: DADA2 presents with vasculitis and Crohn-like gastrointestinal inflammation.,,low,partD_expansion
+OTULIN,driver,genetic,PROTECTIVE: OTULIN deficiency (otulipenia) causes autoinflammation with diarrhoea and gut inflammation.,,low,partD_expansion
+IKBKB,driver,genetic,PROTECTIVE: IKBKB deficiency causes combined immunodeficiency reported with enteropathy.,,low,partD_expansion
+IL21R,driver,genetic,PROTECTIVE: IL21R deficiency causes cryptosporidial cholangitis with colitis-like gut disease.,,low,partD_expansion
+DOCK2,driver,genetic,PROTECTIVE: DOCK2 deficiency causes early-onset combined immunodeficiency with colitis.,,low,partD_expansion
+CARD11,driver,genetic,PROTECTIVE: damaging germline CARD11 variants found among FOXP3-negative IPEX-like immune dysregulation with enteropathy.,https://pmc.ncbi.nlm.nih.gov/articles/PMC8526646,medium,partD_expansion
+BCL10,driver,genetic,PROTECTIVE: BCL10 deficiency causes combined immunodeficiency with gastrointestinal inflammation.,,low,partD_expansion
+STIM1,driver,genetic,PROTECTIVE: STIM1 deficiency causes CRAC channelopathy with autoimmune enteropathy.,,low,partD_expansion
+ORAI1,driver,genetic,PROTECTIVE: ORAI1 deficiency causes CRAC channelopathy reported with enteropathy.,,low,partD_expansion
+CORO1A,driver,genetic,PROTECTIVE: coronin-1A deficiency causes T-cell immunodeficiency reported with colitis.,,low,partD_expansion
+WIPF1,driver,genetic,PROTECTIVE: WIP deficiency gives a WAS-like phenotype with colitis.,,low,partD_expansion
+ITK,driver,genetic,PROTECTIVE: ITK deficiency causes lymphoproliferation with gastrointestinal inflammation. Verified: RITLECITINIB (an approved drug) targets it and reached PHASE3 in IBD.,NCT EUCTR2021-003702-42-ES,high,partD_expansion;amass_trial_verified;also_clinical
+LCK,driver,genetic,PROTECTIVE: LCK deficiency causes combined immunodeficiency reported with enteropathy.,,low,partD_expansion
+STK4,driver,genetic,PROTECTIVE: MST1/STK4 deficiency causes combined immunodeficiency reported with IBD-like disease.,,low,partD_expansion
+PIK3R1,driver,genetic,PROTECTIVE: p85alpha loss causes APDS2-like disease with enteropathy and nodular lymphoid hyperplasia.,,low,partD_expansion
+AICDA,driver,genetic,PROTECTIVE: AID deficiency causes hyper-IgM syndrome with lymphoid hyperplasia and enteropathy.,,low,partD_expansion
+TNFRSF13B,driver,genetic,TACI variants in CVID-spectrum disease with granulomatous and inflammatory bowel involvement.,,low,partD_expansion
+ICOS,driver,genetic,PROTECTIVE: ICOS deficiency causes CVID-like disease with inflammatory bowel disease in a subset.,,low,partD_expansion
+SH2D1A,driver,genetic,"PROTECTIVE: SAP deficiency (XLP1) can present with colitis, as for its XIAP counterpart.",,low,partD_expansion
+AIRE,driver,genetic,PROTECTIVE: APECED from AIRE loss includes autoimmune enteropathy and malabsorption.,,low,partD_expansion
+TRNT1,driver,genetic,PROTECTIVE: SIFD from TRNT1 loss reported with enteropathy and intestinal inflammation.,,low,partD_expansion
+DUOXA2,driver,genetic,PROTECTIVE: maturation factor for DUOX2; biallelic loss implicated in very-early-onset IBD.,,low,partD_expansion
+SLC7A7,driver,genetic,PROTECTIVE: lysinuric protein intolerance reported with Crohn-like colitis.,,low,partD_expansion
+JAGN1,driver,genetic,PROTECTIVE: JAGN1 severe congenital neutropenia reported with IBD-like bowel inflammation.,,low,partD_expansion
+RAC2,driver,genetic,PROTECTIVE: RAC2 defects impair neutrophil function and are reported with colitis.,,low,partD_expansion
+NCKAP1L,driver,genetic,PROTECTIVE: HEM1 deficiency causes immune dysregulation reported with colitis.,,low,partD_expansion
+EPG5,driver,genetic,PROTECTIVE: Vici syndrome from EPG5 loss includes chronic diarrhoea and colitis.,,low,partD_expansion
+PSTPIP1,driver,genetic,PAPA-spectrum autoinflammation; PSTPIP1 variants reported in pyoderma gangrenosum with IBD.,,low,partD_expansion
+IL33,driver,genetic,IL-33/ST2 axis upregulated in inflamed IBD mucosa; IL33 variant linked to extensive colitis.,PMID 28860510,medium,partD_expansion
+IL1RL1,driver,genetic,ST2; functional promoter variant regulates corticosteroid-induced soluble ST2 in ulcerative colitis.,PMID 28860510,high,partD_expansion
+IL36A,driver,experimental,IL-36alpha specifically elevated in ulcerative colitis mucosa; IL-36R deficiency reduces murine colitis.,Mucosal Immunol 2016 mi2015134,high,partD_expansion
+IL36G,driver,experimental,IL-36gamma raised in inflamed IBD mucosa; induces epithelial CXC chemokines via MyD88 and NF-kB.,Mucosal Immunol 2016 mi2015134,high,partD_expansion
+IL36RN,driver,genetic,PROTECTIVE: IL-36 receptor antagonist; rare loss-of-function missense variants found in Crohn disease.,Mucosal Immunol 2016 mi2015134,medium,partD_expansion
+IL22RA1,driver,clinical,IL-22 receptor; IL-22 agonist efmarodocokin alfa reached randomized phase II in UC but stopped for futility.,Clin Gastroenterol Hepatol 2025 efmarodocokin alfa phase II,high,partD_expansion
+IL22RA2,unclear,experimental,IL-22 binding protein neutralises IL-22 within the AIM2/IL-18/IL-22BP axis in colitis.,,low,partD_expansion
+IL20RA,unclear,experimental,Shared receptor for IL-19/IL-20/IL-24; IL-20 subfamily raised in IBD mucosa.,,low,partD_expansion
+IL19,unclear,experimental,IL-20 subfamily cytokine raised in ulcerative colitis mucosa and serum.,,low,partD_expansion
+IL20,unclear,experimental,IL-20 subfamily cytokine raised in IBD mucosa; blockade tested in immune-mediated disease.,,low,partD_expansion
+IL12A,driver,experimental,IL-12/IL-35 shared p35 subunit; partners EBI3 to form the regulatory cytokine IL-35. Verified: USTEKINUMAB (an approved drug) targets it and reached PHASE3 in IBD.,NCT NCT01369355,high,partD_expansion;amass_trial_verified;also_clinical
+IL27RA,unclear,experimental,CONTEXT: IL-27Ra on transferred T cells required for full colitis; IL-27 also reported protective.,https://pmc.ncbi.nlm.nih.gov/articles/PMC3989480,medium,partD_expansion
+EBI3,unclear,experimental,CONTEXT: shared IL-27/IL-35 subunit; Ebi3-deficient mice develop more severe colitis than IL-27p28-deficient mice.,https://pmc.ncbi.nlm.nih.gov/articles/PMC3624892,medium,partD_expansion
+IL9,driver,experimental,IL-9 raised in ulcerative colitis; IL-9 deficiency or anti-IL-9 suppresses oxazolone colitis.,Gerlach Nat Immunol 2014 PMID 24908389,high,partD_expansion
+SPI1,driver,experimental,PU.1+ IL-9-producing Th9 cells expanded in ulcerative colitis; T-cell PU.1 deletion protects mice.,Gerlach Nat Immunol 2014 PMID 24908389,high,partD_expansion
+IL17F,driver,experimental,Co-expressed with IL-17A in IBD mucosa; targeted by dual IL-17A/F blockade in immune-mediated disease.,,low,partD_expansion
+IL17C,driver,experimental,Epithelial IL-17C acts on IL-17RE to amplify mucosal inflammation in colitis models.,,low,partD_expansion
+IL25,unclear,experimental,IL-25 (IL-17E) epithelial alarmin restrains Th17-driven colitis in mice.,,low,partD_expansion
+TSLP,driver,experimental,Epithelial TSLP conditions dendritic cells for intestinal tolerance; TSLPR loss worsens colitis.,,low,partD_expansion
+IL18BP,unclear,clinical,"IL-18 binding protein; recombinant tadekinig alfa neutralises IL-18, which is raised in IBD mucosa.",,low,partD_expansion
+TNFSF4,driver,experimental,OX40L on ILC3s required for chronic T-cell colitis; anti-OX40L reduces murine colitis.,Dis Model Mech 2021 oxelumab in UC,high,partD_expansion
+CSF1R,driver,experimental,CSF1 receptor; CSF1R blockade depletes intestinal macrophages and modifies experimental colitis.,,low,partD_expansion
+IRAK4,driver,experimental,Kinase downstream of MyD88; IRAK4 inhibitors and degraders developed for immune-mediated disease.,,low,partD_expansion
+MYD88,unclear,experimental,"CONTEXT: MyD88 required for TLR5-knockout colitis and Paneth antimicrobial output, yet its loss worsens DSS injury.",Vijay-Kumar J Clin Invest 2007,high,partD_expansion
+TLR5,driver,experimental,TLR5-deficient mice develop spontaneous MyD88-dependent colitis; anti-flagellin antibodies mark Crohn disease.,Vijay-Kumar J Clin Invest 2007,high,partD_expansion
+TLR3,unclear,experimental,Viral dsRNA sensor; TLR3 signalling modulates epithelial injury in experimental colitis.,,low,partD_expansion
+TLR7,unclear,experimental,TLR7 agonists and antagonists modify experimental colitis; expressed on mucosal myeloid cells.,,low,partD_expansion
+NOD1,driver,experimental,"PROTECTIVE: Nod1-null mice show more epithelial apoptosis, permeability and cytokines in colitis; linked to ulcerative colitis.",https://pmc.ncbi.nlm.nih.gov/articles/PMC2804847,high,partD_expansion
+TIFA,driver,experimental,"Adaptor for ALPK1 ADP-heptose sensing, driving epithelial NF-kB activation in gut inflammation.",,low,partD_expansion
+NLRP6,driver,experimental,"PROTECTIVE: Nlrp6-null mice show dysbiosis, low IL-18, hyperplasia and worse DSS colitis.",Elinav Cell 2011 PMID 21565393,high,partD_expansion
+AIM2,driver,experimental,"PROTECTIVE: Aim2-null mice show impaired epithelial IL-18, dysbiosis and increased colitis susceptibility.",PMID 26655906,high,partD_expansion
+PYCARD,driver,experimental,PROTECTIVE: ASC adaptor; Pycard-null mice are hypersusceptible to DSS colitis.,Elinav Cell 2011 PMID 21565393,high,partD_expansion
+GSDMD,unclear,experimental,"CONTEXT: activated during colitis, yet macrophage GSDMD restrains colitis by limiting cGAS-driven inflammation.",Sci Adv 2020 GSDMD macrophages colitis,high,partD_expansion
+NLRP12,driver,experimental,PROTECTIVE: Nlrp12-deficient mice show dysbiosis and increased colonic inflammation.,,low,partD_expansion
+NLRP1,unclear,experimental,Epithelial inflammasome sensor; NLRP1 gain-of-function variants cause autoinflammation with gut involvement.,,low,partD_expansion
+STING1,unclear,experimental,CONTEXT: constitutively active STING causes spontaneous colitis and fibrosis; STING agonism worsens DSS colitis.,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6776661/,high,partD_expansion
+CGAS,unclear,experimental,DNA sensor upstream of STING; epithelial mtDNA-cGAS signalling implicated in colitis.,,low,partD_expansion
+TBK1,unclear,experimental,Kinase downstream of STING and in xenophagy; modulates mucosal innate signalling.,,low,partD_expansion
+RIPK3,unclear,experimental,CONTEXT: necroptosis kinase; caspase-8 loss drives RIPK3-dependent Paneth cell death and terminal ileitis.,Gunther Nature 2011,medium,partD_expansion
+MLKL,unclear,experimental,Necroptosis executioner downstream of RIPK3; MLKL-dependent epithelial death reported in Crohn ileum.,,low,partD_expansion
+FADD,driver,experimental,PROTECTIVE: epithelial FADD prevents RIPK3-mediated necrosis and chronic intestinal inflammation in mice.,Welz Nature 2011,medium,partD_expansion
+CLEC7A,driver,experimental,Dectin-1 senses commensal fungal beta-glucans upstream of CARD9 and influences colitis severity.,Iliev Science 2012,high,partD_expansion
+SOCS1,driver,experimental,CONTEXT: Socs1-deficient mice develop IFN-gamma-dependent colitis; negative regulator of JAK/STAT.,,low,partD_expansion
+TBX21,unclear,experimental,CONTEXT: T-bet drives Th1 colitis while Tbx21/Rag2 double-null mice develop TRUC colitis.,Garrett Cell 2007,medium,partD_expansion
+ETS1,driver,experimental,ETS-1 raised in IBD CD4 T cells; overexpression worsens transfer and DSS colitis via CIRBP.,J Autoimmun 2022 ETS-1 CIRBP in IBD,high,partD_expansion
+CIRBP,driver,experimental,Functional target of ETS-1 promoting Th1 responses in inflamed IBD mucosa.,J Autoimmun 2022 ETS-1 CIRBP in IBD,medium,partD_expansion
+GATA3,driver,experimental,Th2 master regulator required for Th9 differentiation; Th2 programmes drive ulcerative colitis models.,,low,partD_expansion
+STAT6,driver,experimental,IL-4/IL-13 signal transducer required for Th2 and Th9 programmes in ulcerative colitis models.,,low,partD_expansion
+GLIS3,driver,experimental,Fibroblast GLIS3 programme stratifies UC severity; fibroblast Glis3 deletion reduces murine pathology.,https://pmc.ncbi.nlm.nih.gov/articles/PMC12820784,medium,partD_expansion
+CCL20,driver,experimental,"Sole CCR6 ligand; upregulated in inflamed colon and Peyer patches, recruiting Th17 and Treg cells.",https://pmc.ncbi.nlm.nih.gov/articles/PMC4338558,high,partD_expansion
+GPR15,driver,experimental,Colon-homing receptor required for colitis in trafficking-dependent models; altered on UC CD4 T cells.,Nat Immunol 2015 doi 10.1038/ni.3079,high,partD_expansion
+CXCL5,driver,genetic,Circulating CXCL5 prioritised as a candidate IBD/UC drug target in plasma proteome Mendelian randomization.,Front Immunol 2024;15:1434369,medium,partD_expansion
+CCL5,driver,experimental,RANTES recruits CCR1/CCR5+ leucocytes to inflamed gut; blockade reduces experimental colitis.,,low,partD_expansion
+CCL21,driver,experimental,CCR7 ligand organising mucosal lymphoid aggregates; raised in IBD mesenteric lymphoid tissue.,,low,partD_expansion
+CCL28,unclear,experimental,Mucosal chemokine for CCR10+ IgA plasma cells; altered in inflamed colon.,,low,partD_expansion
+CXCL12,driver,experimental,"CXCR4 ligand raised in IBD mucosa, supporting lymphocyte retention and angiogenesis.",,low,partD_expansion
+CXCL13,driver,experimental,Drives lymphoid follicle organisation in Crohn mucosa and is raised in inflamed tissue.,,low,partD_expansion
+CXCL16,driver,experimental,"CXCR6 ligand raised in IBD mucosa, recruiting effector T cells and NKT cells.",,low,partD_expansion
+MUC2,driver,experimental,PROTECTIVE: Muc2-null mice develop spontaneous colitis resembling active ulcerative colitis.,Van der Sluis Gastroenterology 2006,high,partD_expansion
+AGR2,driver,experimental,PROTECTIVE: AGR2 is required for MUC2 production; Agr2-null mice are highly susceptible to colitis.,PMID 19359471,high,partD_expansion
+TFF3,response,clinical,PROTECTIVE: recombinant TFF3 enemas were well tolerated but gave no added benefit in left-sided UC.,PMID 15932366,high,partD_expansion
+DEFA5,driver,experimental,PROTECTIVE: Paneth cell alpha-defensin HD-5 specifically reduced in ileal Crohn disease.,Wehkamp PNAS 2005,high,partD_expansion
+DEFA6,driver,experimental,PROTECTIVE: Paneth cell alpha-defensin HD-6 specifically reduced in ileal Crohn disease.,Wehkamp PNAS 2005,high,partD_expansion
+DEFB4A,driver,experimental,PROTECTIVE: inducible beta-defensin-2 induction is attenuated in colonic Crohn disease.,,low,partD_expansion
+REG3A,driver,experimental,PROTECTIVE: human REG3A transgene reduces DSS and TNBS colitis and transfers protection via microbiota.,Gastroenterology REG3A transgenic colitis,medium,partD_expansion
+LYZ,driver,experimental,PROTECTIVE: Paneth cell lysozyme output is reduced with autophagy gene defects in Crohn disease.,,low,partD_expansion
+CEACAM6,driver,experimental,Receptor for adherent-invasive E. coli type 1 pili on ileal epithelium in Crohn disease.,Barnich J Clin Invest 2007,high,partD_expansion
+CLDN2,unclear,experimental,CONTEXT: induced in IBD and raises permeability; transgenics protected from DSS but worse T-cell transfer colitis.,Raju J Clin Invest 2020; Mucosal Immunol 2014,high,partD_expansion
+OCLN,driver,experimental,PROTECTIVE: occludin tight junction protein is downregulated in inflamed IBD epithelium.,,low,partD_expansion
+F11R,unclear,experimental,"CONTEXT: JAM-A loss raises colonic permeability and DSS colitis severity, offset by compensatory TGF-beta T cells.",PMID 18039951,high,partD_expansion
+ABCB1,driver,experimental,PROTECTIVE: Mdr1a-null mice develop spontaneous microbiota-dependent colitis; MDR1 loss seen in ileal Crohn.,Panwala J Immunol 1998,high,partD_expansion
+SLC11A1,unclear,genetic,NRAMP1 divalent metal transporter; candidate IBD gene from mycobacterial susceptibility work.,,low,partD_expansion
+SLC15A1,unclear,experimental,PEPT1 transports bacterial peptides into enterocytes and is induced in inflamed colon.,,low,partD_expansion
+C1GALT1C1,driver,experimental,PROTECTIVE: COSMC loss abolishes core-1 O-glycans and causes spontaneous colitis in mice.,,low,partD_expansion
+LCN2,unclear,experimental,CONTEXT: Lcn2 protects via microbiota and phagocytic clearance yet its induction can worsen colitis; faecal NGAL biomarker.,Moschen Cell Host Microbe 2016; Front Immunol 2019,high,partD_expansion
+GPX4,driver,experimental,PROTECTIVE: low GPX4 with polyunsaturated fat drives ferroptotic enteritis resembling Crohn disease.,Mayr/Adolph Nat Commun 2020,medium,partD_expansion
+ERN1,unclear,experimental,IRE1 arm of the unfolded protein response; epithelial IRE1b loss worsens murine colitis.,,low,partD_expansion
+S100A8,unclear,experimental,CONTEXT: S100A8/A9 homodimers worsen murine enteritis while the calprotectin complex can protect.,Gastroenterology 2025 S100A9 inhibition in colitis,high,partD_expansion
+S100A9,driver,experimental,S100a9 inactivation protects from experimental enteritis and colitis; S100A9 inhibition ameliorates chronic colitis.,Gastroenterology 2025 S100A9 inhibition in colitis,high,partD_expansion
+S100A12,unclear,experimental,Neutrophil alarmin and faecal activity biomarker signalling through RAGE in IBD mucosa.,,low,partD_expansion
+RNF5,driver,experimental,Rnf5-deficient mice develop severe DSS colitis attenuated by S100A8-neutralising antibodies.,Gastroenterology 2025 S100A9 inhibition in colitis,medium,partD_expansion
+MIF,driver,experimental,Macrophage migration inhibitory factor raised in IBD; MIF blockade reduces experimental colitis.,,low,partD_expansion
+SERPINA1,response,experimental,PROTECTIVE: alpha-1 antitrypsin eases murine colitis and spontaneous ileitis; raised in Crohn disease.,Front Immunol 2024 AAT in gut disease,medium,partD_expansion
+ANXA1,driver,experimental,PROTECTIVE: annexin A1 promotes mucosal repair through FPR2 and is depleted in active IBD.,,low,partD_expansion
+ENTPD1,driver,experimental,CD39 degrades extracellular ATP on Tregs; Entpd1-null mice show worse colitis and variants reported in Crohn.,Friedman PNAS 2009,medium,partD_expansion
+NT5E,driver,experimental,CD73 generates adenosine downstream of CD39 and limits experimental colitis.,,low,partD_expansion
+F2RL1,unclear,experimental,PAR2 activation by luminal proteases increases permeability and drives experimental colitis.,,low,partD_expansion
+TRPV1,unclear,experimental,Sensory TRPV1 channel modulates neurogenic inflammation and visceral pain in colitis.,,low,partD_expansion
+TRPA1,unclear,experimental,Sensory TRPA1 channel modulates neurogenic inflammation in experimental colitis.,,low,partD_expansion
+TREM2,unclear,experimental,Macrophage lipid-sensing receptor shaping tissue repair programmes in inflamed gut.,,low,partD_expansion
+CCN2,driver,experimental,CTGF mediates fibrogenesis in stenotic Crohn disease downstream of TGF-beta.,Biomedicines 2025 intestinal fibrosis review,medium,partD_expansion
+IL11RA,driver,experimental,IL-11 receptor; IL-11 drives fibroblast-to-myofibroblast transition in intestinal fibrosis.,Nat Rev Gastroenterol Hepatol 2021 intestinal fibrosis,medium,partD_expansion
+LOXL2,driver,experimental,LOXL2 inhibition is among antifibrotic candidates for Crohn disease strictures.,Biomedicines 2025 intestinal fibrosis review,medium,partD_expansion
+MMP7,driver,experimental,"Matrilysin raised in IBD mucosa, shedding cell-surface proteins and remodelling matrix.",,low,partD_expansion
+ROCK2,driver,experimental,ROCK2 inhibition reduces myofibroblast contraction and Th17 responses in fibrostenotic models.,,low,partD_expansion
+NR1H4,driver,experimental,"PROTECTIVE: FXR activation inhibits inflammation, preserves barrier and reduces DSS and TNBS colitis.",Gadaleta Gut 2011,high,partD_expansion
+NR1I2,driver,experimental,PROTECTIVE: PXR activation limits NF-kB signalling and DSS colitis; NR1I2 variants linked to IBD.,https://pmc.ncbi.nlm.nih.gov/articles/PMC6360586,high,partD_expansion
+NR1H3,driver,experimental,LXR-alpha agonism reduces experimental colitis and modulates macrophage lipid handling.,,low,partD_expansion
+CNR2,driver,experimental,PROTECTIVE: CB2 agonists improve TNBS colitis while the antagonist AM630 worsens it.,JCI ref CB2 activation protects against experimental colitis,high,partD_expansion
+CNR1,unclear,experimental,CB1 signalling limits experimental colitis and modifies motility and visceral pain.,,low,partD_expansion
+CHRNA7,driver,experimental,PROTECTIVE: alpha7 nicotinic agonists and nicotine ameliorate TNBS and DSS colitis via M1 suppression.,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5682330/,high,partD_expansion
+ADORA2A,driver,experimental,A2A adenosine receptor agonism suppresses effector T cells and reduces experimental colitis.,,low,partD_expansion
+ADORA2B,unclear,experimental,A2B adenosine receptor has context-dependent effects on epithelial barrier and colitis severity.,,low,partD_expansion
+FFAR3,driver,experimental,GPR41 short-chain fatty acid receptor contributing to microbiota-dependent mucosal homeostasis.,,low,partD_expansion
+SLC10A2,response,experimental,ASBT bile acid transporter; ileal resection or inflammation causes bile acid diarrhoea in Crohn disease.,,low,partD_expansion
+FGF19,response,experimental,PROTECTIVE: ileal FGF19 is low in Crohn bile acid diarrhoea; FGF19 analogues restore feedback.,,low,partD_expansion
+TPH1,unclear,experimental,Gut tryptophan hydroxylase 1; serotonin from enterochromaffin cells modulates experimental colitis.,,low,partD_expansion
+SLC6A4,response,experimental,"SERT expression falls in inflamed IBD mucosa, raising mucosal serotonin availability.",,low,partD_expansion
+TACR1,unclear,experimental,Substance P receptor NK1R mediates neurogenic inflammation in experimental colitis.,,low,partD_expansion
+VEGFA,driver,experimental,Drives inflammatory angiogenesis in IBD mucosa; blockade reduces experimental colitis.,,low,partD_expansion
+MAPK14,response,clinical,p38alpha; oral inhibitor doramapimod lowered CRP but failed in a 284-patient Crohn disease trial.,PMID 16527696,high,partD_expansion
+MAPK8,response,clinical,JNK1; JNK/p38 inhibitor CNI-1493 gave remission in a small open-label severe Crohn study.,core.ac.uk/display/141590918 CNI-1493 Crohn trial,medium,partD_expansion
+IFNB1,response,clinical,Interferon beta-1a tested in randomized placebo-controlled trials in ulcerative colitis and Crohn disease.,NCT00616434,high,partD_expansion
+EGF,response,clinical,PROTECTIVE: EGF enemas gave marked improvement in a randomized trial in active left-sided ulcerative colitis.,Sinha N Engl J Med 2003,high,partD_expansion
+GH1,response,clinical,Growth hormone tested in Crohn disease to lower disease activity and improve nutrition; small trials only.,Slonim N Engl J Med 2000,medium,partD_expansion
+GHR,response,clinical,Growth hormone receptor mediating the mucosal and nutritional effects of growth hormone in Crohn trials.,,low,partD_expansion
+CD4,response,clinical,Depleting anti-CD4 antibody cM-T412 reduced CDAI in a phase 1 study in steroid-refractory Crohn disease.,Gut 1997 anti-CD4 phase 1 dose finding,high,partD_expansion
+CD52,response,clinical,Alemtuzumab reported in refractory Crohn disease case series; not verified this session.,,low,partD_expansion
+CD28,response,clinical,Abatacept blocks CD28 costimulation via CD80/CD86; failed randomized trials in Crohn disease and UC.,Sandborn Gastroenterology 2012,high,partD_expansion
+DHFR,response,clinical,Methotrexate target; methotrexate induces and maintains remission in Crohn disease.,Feagan N Engl J Med 1995,high,partD_expansion
+ATIC,response,clinical,"AICAR transformylase inhibited by methotrexate polyglutamates, raising adenosine release.",,low,partD_expansion
+MTHFR,response,clinical,Folate pathway variants modify methotrexate toxicity in IBD; pharmacogenetic response gene.,,low,partD_expansion
+IMPDH2,response,clinical,Mycophenolate target; MMF trialled against azathioprine in chronic active Crohn disease and UC.,Aliment Pharmacol Ther MMF versus azathioprine in IBD,medium,partD_expansion
+IMPDH1,response,clinical,Second isoform of the mycophenolate target in lymphocyte purine synthesis.,,low,partD_expansion
+FKBP1A,response,clinical,FKBP12; tacrolimus binds FKBP12 to inhibit calcineurin and is used in refractory UC and Crohn fistulas. Verified: TACROLIMUS (an approved drug) targets it and reached PHASE3 in IBD.,ECCO therapeutic guidance; textbook pharmacology; NCT NCT02954159,high,partD_expansion;amass_trial_verified;also_clinical
+PPP3CB,response,clinical,Calcineurin catalytic subunit inhibited by ciclosporin and tacrolimus in acute severe ulcerative colitis.,,low,partD_expansion
+MTOR,unclear,none,Sirolimus and everolimus share the FKBP12 target without calcineurin inhibition; only case reports in IBD.,,low,partD_expansion
+TPMT,response,clinical,TPMT genotype predicts thiopurine-induced myelosuppression and is tested before azathioprine.,Walker JAMA 2019,high,partD_expansion
+NUDT15,response,clinical,"NUDT15 coding variants give OR about 27 for thiopurine-induced myelosuppression, independent of TPMT.",Walker JAMA 2019,high,partD_expansion
+ITPA,response,clinical,ITPA variants associated with thiopurine intolerance and adverse effects in IBD.,,low,partD_expansion
+NLRX1,driver,clinical,Mitochondrial NLR; NLRX1 agonist NX-13 developed as an oral ulcerative colitis therapy.,Pharmaceuticals 2025 IBD pipeline review,medium,partD_expansion
+ANGPTL3,driver,genetic,"Prioritised with FCGR2A, IL18R1, MST1, HGFAC and IL12B as candidate IBD drug targets in proteome-wide MR.",Int J Colorectal Dis 2024 Fan et al,medium,partD_expansion
+ITPKA,driver,genetic,Circulating ITPKA prioritised as a candidate IBD/UC drug target in plasma proteome Mendelian randomization.,Front Immunol 2024;15:1434369,medium,partD_expansion
+TNFRSF10A,driver,genetic,Plasma TNFRSF10A causally associated with Crohn disease in UK Biobank proteomic Mendelian randomization.,Inflamm Bowel Dis 2026 UK Biobank proteomics MR,medium,partD_expansion
+ULK1,driver,genetic,Autophagy-initiating kinase; ULK1 polymorphisms reported as Crohn disease associated.,https://pmc.ncbi.nlm.nih.gov/articles/PMC10212545,medium,partD_expansion
+ATG5,driver,experimental,Atg5 loss in intestinal epithelium reproduces the Paneth cell granule defect of ATG16L1 risk alleles.,Cadwell Nature 2008,high,partD_expansion
+ATG7,driver,experimental,"Epithelial Atg7 deletion impairs Paneth cell granule formation and lysozyme, sharing ATG16L1 biology.",Cadwell Nature 2008,high,partD_expansion
+OPTN,driver,experimental,Autophagy receptor targeting ubiquitinated bacteria; implicated in Crohn disease xenophagy.,,low,partD_expansion
+ELF3,driver,experimental,Epithelium-specific ESE-1 regulates intestinal epithelial apoptosis and barrier in colitis models.,,low,partD_expansion
+IL1RN,driver,clinical,PROTECTIVE: endogenous IL-1 receptor antagonist; recombinant form anakinra stopped for futility in acute severe UC (IASO).,ISRCTN43717130,medium,partA
+CCL4,response,none,"MIP-1beta, CCR5 ligand induced in activated myeloid cells; no IBD-specific causal evidence.",,low,partA
+CCL3,unclear,experimental,"MIP-1alpha: exogenous CCL3 reported to exacerbate, and deficiency to reduce, TNBS colitis in mice; not verified.",,low,partA
+GPR176,unclear,none,Orphan GPCR; no IBD evidence.,,low,partA
+ADM,unclear,clinical,PROTECTIVE: adrenomedullin infusion missed week-2 primary endpoint in steroid-resistant UC phase 2a; high dose improved Mayo score at week 8.,Kita 2021 J Gastroenterol (PMID 33140199),high,partA
+ASGR2,unclear,none,Asialoglycoprotein receptor subunit on myeloid cells; no IBD evidence.,,low,partA
+IL15,driver,experimental,IL-15-deficient mice are protected from DSS colitis; IL-15 signals through JAK1/JAK3.,Yoshihara 2006 Gut,medium,partA
+CCRL2,unclear,none,Atypical chemerin-presenting receptor; no IBD-specific evidence.,,low,partA
+PILRA,response,none,Inhibitory myeloid receptor; infiltration marker.,,low,partA
+GK,response,none,Glycerol kinase; metabolic gene.,,low,partA
+KCNJ15,unclear,none,Inward-rectifier potassium channel; no IBD evidence.,,low,partA
+LITAF,unclear,genetic,Recalled as candidate at 16p13 IBD locus (SOCS1/LITAF); search did not confirm; LITAF promotes macrophage TNF expression.,,low,partA
+BID,unclear,none,Pro-apoptotic BH3 protein; no IBD-specific causal evidence.,,low,partA
+FGFR2,unclear,clinical,Receptor (IIIb isoform) for FGF7/FGF10; agonist repifermin showed no efficacy in phase 2 UC.,Sandborn 2003 Aliment Pharmacol Ther,medium,partA
+PHLDA1,unclear,none,Immediate-early gene and epithelial stem-cell marker; no IBD causal evidence.,,low,partA
+LDLRAD3,unclear,none,LDL receptor family member; no IBD evidence.,,low,partA
+CSF2RB,driver,genetic,PROTECTIVE: frameshift variant reducing monocyte GM-CSF signalling raises Crohn's risk in Ashkenazi Jews.,Chuang 2016 Gastroenterology (PMC5037012),high,partA
+EPHA7,unclear,none,Ephrin receptor; no IBD evidence.,,low,partA
+TNFRSF10C,unclear,none,TRAIL decoy receptor; no IBD evidence.,,low,partA
+TGM2,unclear,none,"Tissue transglutaminase, the coeliac autoantigen; role in IBD unresolved.",,low,partA
+OLR1,response,none,LOX-1 scavenger receptor induced on inflammatory myeloid cells.,,low,partA
+LPAR1,unclear,experimental,"CONTEXT: Lpar1-deficient mice have a weaker epithelial barrier and worse colitis, though LPA1 antagonists are antifibrotic in lung.",Lin 2018 Am J Pathol,medium,partA
+NADK,unclear,none,NAD kinase; no IBD evidence.,,low,partA
+CD48,unclear,genetic,1q23 IBD locus rs4656958 (CD48/SLAMF1/ITLN1/CD244); causal gene unresolved; anti-CD48 reported to attenuate mouse colitis.,Jostins 2012 Nature doi:10.1038/nature11582,medium,partA
+PHACTR1,unclear,none,"Phosphatase/actin regulator, a vascular GWAS gene; no IBD evidence.",,low,partA
+MEFV,unclear,experimental,PROTECTIVE: pyrin-deficient mice have worse DSS colitis through low IL-18 and barrier loss; human MEFV-IBD association inconsistent.,Sharma 2018 Gastroenterology (PMC5847456),medium,partA
+MAP3K8,driver,genetic,10p11 IBD locus; risk genotype rs1042058 raises TPL2 expression and signalling; TPL2 inhibitor tilpisertib in phase 2 UC.,Hedl 2016 Gut 65:1799; NCT06029972,high,partA;also_clinical
+FGF2,unclear,experimental,PROTECTIVE: FGF2 cooperates with IL-17 to repair damaged epithelium; Fgf2-deficient mice have worse DSS colitis.,Song 2015 Immunity,medium,partA
+SUCNR1,driver,experimental,Sucnr1-deficient mice protected from TNBS colitis and intestinal fibrosis; receptor raised in Crohn's fibroblasts.,Macias-Ceja 2019 Mucosal Immunol doi:10.1038/s41385-018-0087-3,high,partA
+ATP13A3,unclear,none,Polyamine-transporting ATPase; no IBD evidence.,,low,partA
+CEBPD,response,none,Inflammation-induced transcription factor; acute-phase response.,,low,partA
+IER3,unclear,experimental,PROTECTIVE: Ier3-deficient mice reported to develop aggravated DSS colitis; immediate-early NF-kB target; not verified.,,low,partA
+PTPN1,unclear,none,PTP1B phosphatase; no IBD-specific causal evidence.,,low,partA
+PTPN6,unclear,none,SHP-1 phosphatase restraining myeloid signalling; no IBD-specific causal evidence.,,low,partA
+BCL2A1,response,none,NF-kB-induced anti-apoptotic gene in myeloid cells.,,low,partA
+BHLHE40,unclear,experimental,Transcription factor needed for pathogenic T-cell cytokines in autoimmunity models; colitis data limited; not verified.,,low,partA
+CCL3L1,response,none,Copy-number-variable CCL3 paralogue; no IBD causal evidence.,,low,partA
+IRAK3,unclear,experimental,PROTECTIVE: IRAK-M-deficient mice develop exacerbated DSS colitis; negative regulator of TLR signalling.,Berglund 2010 Inflamm Bowel Dis,medium,partA
+CEBPB,unclear,genetic,20q13 IBD SNP rs913678 linked to CEBPB by promoter capture Hi-C in myeloid cells; inflammation-induced transcription factor.,Jostins 2012 Nature doi:10.1038/nature11582; doi:10.1093/ibd/izy330,medium,partA
+SERPINB9,response,none,Granzyme B inhibitor; activation-induced.,,low,partA
+FGF7,unclear,experimental,PROTECTIVE: KGF-deficient mice are more susceptible to DSS colitis and repair poorly.,Chen 2002 Proc Natl Acad Sci USA,medium,partA
+PRDM1,driver,genetic,6q21 Crohn's and UC GWAS locus; rare coding variants found by exome sequencing; T-cell Blimp-1 loss causes colitis in mice.,Ellinghaus 2013 Gastroenterology; Anderson 2011 Nat Genet (PMID 21297633),high,partA
+CSF3R,unclear,clinical,G-CSF receptor and neutrophil marker; filgrastim gave responses only in small open-label Crohn's studies.,Korzenik 2005 Aliment Pharmacol Ther,medium,partA
+CCL4L2,response,none,CCL4 paralogue; activation-induced chemokine.,,low,partA
+RNF19B,unclear,none,E3 ubiquitin ligase (NKLAM); no IBD evidence.,,low,partA
+NOTCH2,unclear,none,Notch receptor; no verified IBD genetic or causal evidence.,,low,partA
+STAT2,response,none,Type I interferon signalling transcription factor; interferon-response gene.,,medium,partA
+LIFR,unclear,genetic,Lies in 5p13 IBD locus rs395157 (OSMR/FYB/LIFR); OSMR is the favoured candidate.,Liu 2015 Nat Genet (PMC4881818),medium,partA
+CDH11,driver,experimental,CDH11-deficient mice largely protected from colitis-induced intestinal fibrosis; raised in fibrostricturing Crohn's fibroblasts.,Franze 2020 J Crohns Colitis doi:10.1093/ecco-jcc/jjz147,high,partA
+ADGRE3,response,none,Myeloid adhesion GPCR (EMR3); infiltration marker.,,low,partA
+MAP2K1,unclear,none,"MEK1 kinase; ubiquitous, no IBD-specific causal evidence.",,low,partA
+TCIRG1,unclear,none,V-ATPase subunit (osteopetrosis gene); no IBD evidence.,,low,partA
+OSCAR,response,none,Osteoclast-associated collagen receptor on myeloid cells; no IBD causal evidence.,,low,partA
+BDNF,unclear,none,Neurotrophin linked to visceral hypersensitivity; no causal IBD evidence.,,low,partA
+PROCR,unclear,experimental,PROTECTIVE: endothelial protein C receptor pathway reported to limit mucosal inflammation in mice; not verified.,,low,partA
+GPR84,unclear,clinical,GPR84 antagonist GLPG1205 did not beat placebo in phase 2a UC (ORIGIN); programme stopped.,NCT02337608; EudraCT 2014-001893-32,high,partA
+CD55,driver,genetic,"PROTECTIVE: CD55 loss causes CHAPLE disease (complement-driven early-onset protein-losing enteropathy), treated by C5 blockade.",Ozen 2017 N Engl J Med,medium,partA
+ITGB2,driver,genetic,"CONTEXT: leukocyte adhesion deficiency type 1 (ITGB2 loss) causes Crohn's-like colitis, yet beta2 integrins mediate leukocyte recruitment.",Uhlig 2014 Gastroenterology 147:990,medium,partA
+ROR1,unclear,none,WNT5A co-receptor; no IBD evidence.,,low,partA
+GADD45B,response,none,Stress-induced gene.,,low,partA
+SH3BGRL3,unclear,none,Small thioredoxin-like protein; no IBD evidence.,,low,partA
+MARCO,response,none,Macrophage scavenger receptor; no IBD causal evidence.,,low,partA
+IGF2R,unclear,none,Mannose-6-phosphate/IGF2 receptor; no IBD evidence.,,low,partA
+CALR,unclear,none,ER chaperone; housekeeping.,,low,partA
+EPHB1,unclear,none,Ephrin receptor; no IBD evidence.,,low,partA
+FJX1,unclear,none,Four-jointed homologue; no IBD evidence.,,low,partA
+CLEC5A,response,none,Myeloid activating lectin; infiltration marker.,,low,partA
+DAPP1,unclear,none,B-cell/myeloid signalling adaptor; no verified IBD evidence.,,low,partA
+NR4A3,response,none,Immediate-early nuclear receptor; stress-induced.,,low,partA
+MRC1,response,none,"CD206, marker of resident macrophages.",,low,partA
+SRA1,unclear,none,Steroid receptor RNA activator; no IBD evidence.,,low,partA
+APOL6,response,none,Interferon-induced gene.,,medium,partA
+MMD,unclear,none,Monocyte-to-macrophage differentiation gene; no IBD evidence.,,low,partA
+HRH2,unclear,experimental,PROTECTIVE: histamine H2 receptor signalling suppresses colitis in mice (Lactobacillus reuteri-derived histamine).,Gao 2015 mBio,medium,partA
+GRIN3A,unclear,none,NMDA receptor subunit; no IBD evidence.,,low,partA
+IFI6,response,none,Interferon-stimulated gene.,,medium,partA
+EDNRA,driver,experimental,"Endothelin receptor antagonists (bosentan, Ro 48-5695) reduce TNBS/DSS colitis in rodents; one human study found no endothelin-IBD link.",PMID 8874149; PMID 16088386,medium,partA
+SH3RF3,unclear,none,E3 ligase/scaffold; no IBD evidence.,,low,partA
+FAM20A,unclear,none,Pseudokinase of the secretory pathway; no IBD evidence.,,low,partA
+SCARF1,unclear,none,Scavenger receptor; no IBD evidence.,,low,partA
+HGF,unclear,experimental,PROTECTIVE: HGF promotes epithelial repair and its delivery reportedly attenuates rodent colitis; not verified.,,low,partA
+PRKAA2,unclear,none,AMPK alpha2 subunit; AMPK activators reported protective in colitis but isoform-specific evidence lacking.,,low,partA
+IL1RAP,unclear,clinical,"Shared co-receptor for IL-1, IL-33 and IL-36; blocking IL-1R (anakinra) or IL-36R (spesolimab) lacked efficacy in UC.",ISRCTN43717130; NCT03482635,medium,partA
+OGFR,unclear,none,Opioid growth factor receptor; no IBD evidence.,,low,partA
+ADORA1,unclear,none,Adenosine A1 receptor; colitis evidence mainly concerns A2A/A2B/A3 receptors.,,low,partA
+CD72,unclear,none,B-cell co-receptor; no IBD evidence.,,low,partA
+STEAP2,unclear,none,Metalloreductase; no IBD evidence.,,low,partA
+PTPN12,unclear,none,PTP-PEST phosphatase; no IBD-specific evidence.,,low,partA
+LGALS9,unclear,genetic,17q11 IBD locus rs2945412 (LGALS9/NOS2); galectin-9 is a TIM-3 ligand; causal gene unresolved.,Jostins 2012 Nature doi:10.1038/nature11582,medium,partA
+EAF1,unclear,none,Transcription elongation factor; no IBD evidence.,,low,partA
+FLT3,unclear,none,Dendritic-cell growth factor receptor; no IBD-specific causal evidence.,,low,partA
+TCIM,unclear,none,Transcriptional regulator; no IBD evidence.,,low,partA
+SQSTM1,unclear,none,p62 autophagy adaptor; no IBD-specific causal evidence.,,low,partA
+CYR61,unclear,experimental,PROTECTIVE: CCN1 promotes mucosal healing in mouse colitis through IL-6; Ccn1 mutant mice recover poorly.,Choi 2015 Mucosal Immunol,medium,partA
+MAPKAPK3,unclear,none,MK3 kinase within the extended 3p21 IBD region; no evidence it is the causal gene.,,low,partA
+IDH3A,unclear,none,TCA-cycle enzyme; housekeeping metabolism.,,low,partA
+RNF149,unclear,none,E3 ubiquitin ligase; no IBD evidence.,,low,partA
+RNF181,unclear,none,E3 ubiquitin ligase; no IBD evidence.,,low,partA
+IL17RA,driver,clinical,PROTECTIVE: anti-IL-17RA brodalumab worsened Crohn's disease; phase 2 stopped early.,Targan 2016 Am J Gastroenterol,high,partA
+IFIT3,response,none,Interferon-stimulated gene.,,medium,partA
+ITGA8,unclear,none,Integrin on myofibroblasts/mesenchyme; no IBD causal evidence.,,low,partA
+EYA4,unclear,none,Transcriptional co-activator/phosphatase; no IBD evidence.,,low,partA
+NFKBIA,unclear,none,"IkB-alpha, NF-kB-induced feedback inhibitor; search found no IBD GWAS association at this gene.",,low,partA
+SERPINB1,response,none,Neutrophil elastase inhibitor; myeloid activation marker.,,low,partA
+UNC5C,unclear,none,Netrin receptor; no IBD evidence.,,low,partA
+THBS1,unclear,experimental,"CONTEXT: thrombospondin-1-deficient mice reported to have worse DSS colitis, yet TSP-1 activates latent TGF-beta; not verified.",,low,partA
+IGFLR1,unclear,none,IGF-like family receptor; no IBD evidence.,,low,partA
+CSGALNACT2,unclear,none,Chondroitin sulfate synthesis enzyme; no IBD evidence.,,low,partA
+PLPP1,unclear,none,Lipid phosphate phosphatase; no IBD evidence.,,low,partA
+CXCL11,response,none,Canonical IFN-gamma-induced chemokine.,,medium,partA
+TLR8,unclear,none,Endosomal RNA sensor on myeloid cells; no robust IBD causal evidence.,,low,partA
+C9orf3,unclear,none,Aminopeptidase O (AOPEP); no IBD evidence.,,low,partA
+SSH2,unclear,none,Cofilin phosphatase; no IBD evidence.,,low,partA
+GPR85,unclear,none,Orphan GPCR; no IBD evidence.,,low,partA
+TMEM165,unclear,none,Golgi manganese transporter; no IBD evidence.,,low,partA
+HCK,unclear,none,Myeloid Src-family kinase; no IBD-specific causal evidence.,,low,partA
+MNAT1,unclear,none,CDK-activating kinase subunit; housekeeping.,,low,partA
+SSR3,unclear,none,ER translocon subunit; housekeeping.,,low,partA
+PAK1,unclear,experimental,PAK1 reported overactive in IBD mucosa and inhibited by mesalazine; deletion reduces colitis-associated tumours; not verified.,,low,partA
+ARF1,unclear,none,Golgi trafficking GTPase; housekeeping.,,low,partA
+VAMP5,response,none,IFN-inducible SNARE protein.,,low,partA
+ABL1,unclear,none,Ubiquitous tyrosine kinase; no IBD-specific evidence.,,low,partA
+SRPK1,unclear,none,Splicing kinase; no IBD evidence.,,low,partA
+ATAD2,unclear,none,Chromatin ATPase linked to proliferation; no IBD evidence.,,low,partA
+PRKAR2B,unclear,none,PKA regulatory subunit; no IBD evidence.,,low,partA
+TNFSF14,unclear,clinical,"CONTEXT: LIGHT-deficient mice develop worse colitis, yet T-cell LIGHT overexpression causes it; anti-LIGHT CERC-002 open-label phase 1b Crohn's.",Krause 2014 Gastroenterology (PMID 24560868); healio.com/news/gastroenterology/20210908/cerecor-announces-positive-results-for-cerc002-in-crohns-disease-treatment,high,partA
+ADGRL2,unclear,none,Latrophilin adhesion GPCR; no IBD evidence.,,low,partA
+NR2F1,unclear,none,COUP-TF1 nuclear receptor; no IBD evidence.,,low,partA
+YES1,unclear,none,Src-family kinase upstream of YAP in epithelial regeneration; no IBD-specific causal evidence.,,low,partA
+PRKCB,unclear,genetic,16p12 IBD GWAS locus rs7404095 lies in PRKCB; role in gut inflammation untested.,Jostins 2012 Nature doi:10.1038/nature11582,medium,partA
+BMPR2,unclear,none,BMP type II receptor; no IBD-specific evidence.,,low,partA
+ALDH1A2,unclear,none,Retinoic acid synthesis enzyme supporting gut Treg induction; no direct IBD causal evidence.,,low,partA
+CSF1,unclear,experimental,"CONTEXT: CSF-1 blockade reported to reduce DSS colitis, but CSF1R signalling maintains homeostatic gut macrophages; not verified.",,low,partA
+MMP12,driver,experimental,MMP12-deficient mice have milder DSS colitis; macrophage elastase aids macrophage transmigration and barrier loss.,Nighot 2021 J Crohns Colitis,medium,partA
+PKM,response,none,Glycolytic enzyme; metabolic response.,,low,partA
+PRKD1,unclear,none,Protein kinase D1; no IBD-specific evidence.,,low,partA
+TRIM9,unclear,none,Neuronal E3 ligase; no IBD evidence.,,low,partA
+P2RY14,unclear,none,UDP-glucose receptor; emerging colitis data not verified.,,low,partA
+WNK3,unclear,none,WNK kinase; no IBD evidence.,,low,partA
+CTHRC1,response,none,Marker of activated collagen-producing fibroblasts.,,low,partA
+PCBP3,unclear,none,RNA-binding protein; no IBD evidence.,,low,partA
+GPR157,unclear,none,Orphan GPCR; no IBD evidence.,,low,partA
+LTB4R,unclear,experimental,BLT1 leukotriene B4 receptor; LTB4 pathway blockade reduces rodent colitis but 5-lipoxygenase inhibition disappointed in UC; not verified.,,low,partA
+ADAM28,unclear,none,Lymphocyte metalloprotease; no IBD evidence.,,low,partA
+FAM126A,unclear,none,"Hyccin (HYCC1), PI4K complex component; no IBD evidence.",,low,partA
+ITGAM,unclear,experimental,"CONTEXT: CD11b blockade reduced, but CD11b deficiency worsened, rodent colitis in different reports; mainly a myeloid marker; not verified.",,low,partA
+TJP1,unclear,experimental,PROTECTIVE: epithelial ZO-1 is reduced in IBD and is required for mucosal repair in mice.,Kuo 2021 Gastroenterology,medium,partA
+PAK2,unclear,none,Ubiquitous p21-activated kinase; no IBD evidence.,,low,partA
+PROK2,unclear,none,"Prokineticin 2, raised in inflamed gut; no verified causal evidence.",,low,partA
+CDK5,unclear,none,Atypical cyclin-dependent kinase; no IBD-specific evidence.,,low,partA
+LDHB,unclear,none,Lactate dehydrogenase B; housekeeping metabolism.,,low,partA
+THBD,driver,experimental,PROTECTIVE: thrombomodulin is reduced in IBD mucosa; recombinant soluble thrombomodulin attenuates DSS colitis and promotes mucosal healing.,PMID 26302768; PMID 34370890,high,partA
+CSF2RA,driver,clinical,PROTECTIVE: GM-CSF receptor alpha; defective receptor function reported in IBD; agonist sargramostim gave mixed results in Crohn's.,Goldstein 2011 Gastroenterology; Korzenik 2005 N Engl J Med,medium,partA
+NRP1,unclear,none,Neuropilin-1 co-receptor; no IBD-specific causal evidence.,,low,partA
+PTGES2,unclear,none,Membrane-associated PGE synthase-2; no IBD evidence.,,low,partA
+SBNO2,unclear,genetic,19p13 Crohn's GWAS locus (GPX4/SBNO2); IL-10/STAT3-induced regulator in macrophages; coding-variant evidence not verified.,Franke 2010 Nat Genet (PMC3299551),medium,partA
+CELSR1,unclear,none,Planar cell polarity cadherin; no IBD evidence.,,low,partA
+SLC39A8,driver,genetic,PROTECTIVE: missense A391T (hypomorphic ZIP8) raises Crohn's risk; knock-in mice have impaired barrier and worse colitis.,Li 2016 Gastroenterology; Nakata 2020 Proc Natl Acad Sci USA,high,partA
+CTSK,unclear,experimental,PROTECTIVE: cathepsin K-deficient mice develop more severe chronic colitis; extracellular cathepsin K is antimicrobial.,Sina 2013 Gut,medium,partA
+TPM4,unclear,none,Tropomyosin; cytoskeletal housekeeping.,,low,partA
+NPFFR1,unclear,none,Neuropeptide FF receptor; no IBD evidence.,,low,partA
+TRAF3,unclear,none,TNFR/TLR signalling adaptor; no verified IBD-specific evidence.,,low,partA
+FCER1G,response,none,Fc receptor common gamma chain; myeloid marker.,,low,partA
+LAMP3,response,none,DC-LAMP; interferon-induced activation marker.,,low,partA
+ALPL,response,none,"Tissue-nonspecific alkaline phosphatase, a neutrophil marker; the protective gut isoform is ALPI.",,low,partA
+GRIK4,unclear,none,Glutamate receptor; no IBD evidence.,,low,partA
+MRGPRF,unclear,none,Orphan Mas-related GPCR; no IBD evidence.,,low,partA
+ACPP,unclear,none,Prostatic acid phosphatase (ACP3); no IBD evidence.,,low,partA
+CD86,unclear,clinical,"Abatacept (CTLA4-Ig, blocks CD80/CD86) was ineffective in Crohn's and UC.",Sandborn 2012 Gastroenterology (PMID 22504093),high,partA
+KDELR2,unclear,none,ER retention receptor; housekeeping.,,low,partA
+WNT4,unclear,none,WNT ligand; no IBD-specific evidence.,,low,partA
+SPNS1,unclear,none,Lysosomal lysophospholipid transporter; no IBD evidence.,,low,partA
+RND3,unclear,none,Atypical Rho GTPase; no IBD evidence.,,low,partA
+GRIA3,unclear,none,Glutamate receptor; no IBD evidence.,,low,partA
+SP140,driver,genetic,PROTECTIVE: 2q37 Crohn's risk variants lower SP140; Sp140 knockdown or deletion worsens DSS colitis through macrophage dysfunction.,Mehta 2017 Sci Immunol; Franke 2010 Nat Genet (PMC3299551),high,partA
+CCR3,unclear,none,Eotaxin receptor on eosinophils; no verified IBD causal or trial evidence.,,low,partA
+IL17RC,driver,clinical,PROTECTIVE: obligate partner of IL-17RA; blocking IL-17A (secukinumab) or IL-17RA (brodalumab) worsened Crohn's.,Hueber 2012 Gut; Targan 2016 Am J Gastroenterol,medium,partA
+PPIB,unclear,none,Cyclophilin B; ER housekeeping chaperone.,,low,partA
+RORB,unclear,none,Nuclear receptor mainly of neural tissue; no IBD evidence.,,low,partA
+FCGR3B,unclear,genetic,Lies in 1q23 FCGR UC locus; FCGR3B copy number reported associated with UC in Japanese; not verified.,,low,partA
+BACH1,driver,experimental,"Bach1-deficient mice have milder TNBS colitis, linked to heme oxygenase-1-high macrophages.",Harusato 2013 Inflamm Bowel Dis,medium,partA
+FAR1,unclear,none,Fatty acyl-CoA reductase; no IBD evidence.,,low,partA
+CD244,unclear,genetic,Lies in 1q23 IBD locus rs4656958 (CD48/SLAMF1/ITLN1/CD244); causal gene unresolved.,Jostins 2012 Nature doi:10.1038/nature11582,medium,partA
+IL34,unclear,experimental,"CONTEXT: IL-34 is raised in IBD and stimulates fibroblast collagen, yet Il34-deficient mice reported more DSS-susceptible; not verified.",,low,partA
+GRK5,unclear,none,GPCR kinase; no IBD-specific evidence.,,low,partA
+SCPEP1,unclear,none,Lysosomal serine carboxypeptidase; no IBD evidence.,,low,partA
+MYLK,driver,experimental,Epithelial long MLCK drives TNF-induced tight-junction barrier loss; MLCK knockout or inhibition limits experimental colitis.,Su 2009 Gastroenterology; Graham 2019 Nat Med,medium,partA
+TP53RK,unclear,none,KEOPS complex kinase; housekeeping.,,low,partA
+TLR4,unclear,experimental,CONTEXT: TLR4-deficient mice have worse DSS injury (impaired repair); D299G association with IBD not confirmed by GWAS.,Rakoff-Nahoum 2004 Cell,medium,partA
+TNFRSF19,unclear,none,"TROY, a WNT target on stem cells; no IBD evidence.",,low,partA
+SAMD9L,response,none,Interferon-stimulated gene.,,medium,partA
+TRPV4,driver,experimental,"TRPV4 activation induces, and antagonism reduces, colitis in mice; channel raised in IBD epithelium.",D'Aldebert 2011 Gastroenterology,medium,partA
+STK17B,unclear,none,DRAK2 kinase; no IBD-specific evidence.,,low,partA
+LMNB1,unclear,none,Nuclear lamin; proliferation-linked housekeeping gene.,,low,partA
+PRNP,unclear,experimental,PROTECTIVE: prion protein-deficient mice reported more susceptible to DSS colitis; not verified.,,low,partA
+PRKAR1A,unclear,none,PKA regulatory subunit; housekeeping.,,low,partA
+NMI,response,none,Interferon-stimulated gene.,,medium,partA
+TNFRSF8,unclear,none,CD30; soluble CD30 raised in active IBD; no causal evidence.,,low,partA
+GRK3,unclear,none,GPCR kinase; no IBD evidence.,,low,partA
+CR1L,unclear,none,Complement receptor 1-like; no IBD evidence.,,low,partA
+CXCL6,unclear,clinical,"ELR+ CXC chemokine of IL-1-driven fibroblasts; among ligands neutralised by eltrekibart (phase 2 UC, no results); mechanism from memory.",NCT06598943,medium,partB_recheck
+CXCL1,unclear,clinical,"CONTEXT: Cxcl1-knockout mice had worse DSS colitis in one study, milder in another; neutralised by eltrekibart (phase 2 UC).",Shea-Donohue 2008 Innate Immun (PMC2614619); NCT06598943,medium,partB_recheck
+TNFSF13B,unclear,experimental,BAFF-blocking antibody attenuated chronic DSS colitis in mice; BAFF raised in IBD serum and stool; no IBD trial found.,Zhang 2022 Front Immunol (PMID 35320937),medium,partB_recheck
+MMP1,unclear,none,Collagenase upregulated in inflamed mucosa; tissue-damage effector without gene-specific causal evidence; not re-searched.,,low,partB_recheck
+RELT,unclear,none,TNF receptor superfamily member with no IBD-specific evidence; not re-searched.,,low,partB_recheck
+RARRES2,unclear,experimental,"CONTEXT: exogenous chemerin aggravated DSS colitis, but chemerin-knockout mice had worse colitis and CMKLR1 loss was not protective.",Lin 2014 Cell Mol Immunol (PMC4085517); PMC4562582,high,partB_recheck
+FPR2,unclear,experimental,PROTECTIVE: Fpr2-deficient mice show defective epithelial homeostasis and restitution in DSS colitis and more colitis-associated tumours.,Chen 2013 J Clin Invest 123:1694,high,partB_recheck
+ITGAV,unclear,experimental,"CONTEXT: myeloid alpha-v loss causes spontaneous colitis (failed TGF-beta activation), yet alpha-v integrins activate TGF-beta in fibrosis.",Lacy-Hulbert 2007 Proc Natl Acad Sci USA,medium,partB_recheck
+ITGAX,response,none,CD11c; myeloid/dendritic cell marker.,,medium,partB_recheck
+PTGES,unclear,experimental,PROTECTIVE: mPGES-1-deficient mice develop exacerbated DSS colitis with heightened Th1/Th17 responses.,doi:10.1186/s41232-021-00188-1 (PMC8725565),high,partB_recheck
+GPR132,unclear,experimental,PROTECTIVE: G2A-deficient mice develop worse DSS colitis; G2A dampens inflammation through IFN-gamma.,Frasch 2016 J Immunol 197:1425 (PMC4975950),high,partB_recheck
+LYN,unclear,experimental,PROTECTIVE: Lyn-deficient mice are highly susceptible to DSS colitis; Lyn gain-of-function mice are protected through IL-22.,Bishop 2014 Mucosal Immunol doi:10.1038/mi.2013.60,high,partB_recheck
+LILRB1,response,none,Inhibitory leukocyte Ig-like receptor; myeloid marker; not re-searched.,,low,partB_recheck
+IFNAR2,unclear,genetic,"Within 21q22 Crohn's locus rs2284553, whose key genes are IFNGR2/IFNAR1; IFNAR2 not a named candidate.",Jostins 2012 Nature doi:10.1038/nature11582,medium,partB_recheck
+BMP7,unclear,experimental,PROTECTIVE: BMP7 reduced TNBS colitis severity in rats and prevented TGF-beta-driven fibrosis in mouse TNBS colitis.,Maric 2003 J Cell Physiol doi:10.1002/jcp.10275; PMC2888433,high,partB_recheck
+LILRA5,response,none,Myeloid activating receptor; marker of monocyte/macrophage infiltration; not re-searched.,,low,partB_recheck
+ADGRE2,response,none,Myeloid adhesion GPCR (EMR2); activation/infiltration marker; not re-searched.,,low,partB_recheck
+PLAUR,unclear,experimental,PROTECTIVE: uPAR-knockout mice develop more severe colitis with M1-skewed macrophages and impaired phagocytosis.,Genua 2015 Gut 64:589,high,partB_recheck
+LILRB3,response,none,Inhibitory leukocyte Ig-like receptor; myeloid marker; not re-searched.,,low,partB_recheck
+ASGR1,unclear,none,Asialoglycoprotein receptor; no IBD evidence; not re-searched.,,low,partB_recheck
+LILRB2,response,none,Inhibitory leukocyte Ig-like receptor; myeloid marker; not re-searched.,,low,partB_recheck
+FGR,unclear,none,Myeloid Src-family kinase; no IBD-specific evidence; not re-searched.,,low,partB_recheck
+ITGA2,unclear,clinical,Anti-alpha2beta1 (VLA-2) antibody vatelizumab phase 2 UC trial was terminated; efficacy not established.,NCT01659138; EudraCT 2012-002013-19,medium,partB_recheck
+PLAU,unclear,experimental,CONTEXT: uPA deletion or blockade ameliorated DSS colitis in one study; uPA-deficient mice healed ulcers poorly in another.,PMC9938860 (Sci Rep 2023); PMC4101295 (Transl Oncol 2014),high,partB_recheck
+ITGA5,unclear,experimental,Alpha5beta1 antagonist ATN-161 recalled to reduce angiogenesis and colitis in IL-10-deficient mice; not verified.,,low,partB_recheck
+PDE10A,unclear,none,Phosphodiesterase mainly studied in brain; no IBD evidence; not re-searched.,,low,partB_recheck
+SRC,unclear,none,Ubiquitous tyrosine kinase; no IBD-specific causal evidence; not re-searched.,,low,partB_recheck
+BAZ1A,unclear,none,Chromatin remodelling factor; no IBD evidence; not re-searched.,,low,partB_recheck
+HBEGF,unclear,experimental,PROTECTIVE: mice lacking ILC3-derived HB-EGF are more susceptible to TNF-driven epithelial death and intestinal inflammation.,Zhou 2022 Nat Immunol (PMC8842850),medium,partB_recheck
+PIM3,unclear,genetic,22q13 UC locus rs5771069 annotated to PIM3/IL17REL; causal gene unresolved.,Franke 2010 Nat Genet (PMID 20228798); Anderson 2011 Nat Genet (PMC3084597),high,partB_recheck
+THY1,response,none,CD90 fibroblast marker; expanded with inflammatory fibroblasts.,,medium,partB_recheck
+PIM1,driver,experimental,"Selective Pim-1 inhibitor ameliorated DSS and TNBS colitis in mice, skewing T cells toward Tregs.",Shen 2012 Dig Dis Sci doi:10.1007/s10620-012-2106-7; PMID 29551611,medium,partB_recheck
+LILRA1,response,none,Activating leukocyte Ig-like receptor; myeloid marker; not re-searched.,,low,partB_recheck
+SOD2,response,none,Mitochondrial antioxidant induced by NF-kB and cytokines; generic stress response.,,medium,partB_recheck
+ADGRE5,unclear,experimental,PROTECTIVE: epithelial CD97 overexpression attenuated DSS colitis by strengthening adherens junctions; single-lab study.,Becker 2010 PLoS One (PMC2801611),medium,partB_recheck
+NNMT,response,none,Metabolic enzyme upregulated in activated fibroblasts; not re-searched.,,low,partB_recheck
+IL2,driver,genetic,PROTECTIVE: 4q27 IL2/IL21 locus; Il2-deficient mice develop colitis; low-dose IL-2 tested in phase 1b/2a UC.,Festen 2009 Gut (PMID 19201773); Allegretti 2023 Gastroenterology,medium,partC_catalogue;also_clinical
+IL21,driver,genetic,"CONTEXT: 4q27 IL2/IL21 locus; IL21 deficiency causes early-onset IBD; anti-IL-21 NNC0114-0006 phase 2 Crohn's completed, efficacy unpublished.",Salzer 2014 J Allergy Clin Immunol; NCT01751152,medium,partC_catalogue;also_clinical
+IFNG,unclear,genetic,12q15 IFNG/IL26/IL22 UC locus; anti-IFN-gamma fontolizumab had limited efficacy in Crohn's.,Silverberg 2009 Nat Genet; Reinisch 2010 Inflamm Bowel Dis,medium,partC_catalogue;also_clinical
+IL13,unclear,clinical,Anti-IL-13 antibodies tralokinumab and anrukinzumab failed primary endpoints in phase 2 UC.,Danese 2015 Gut; Reinisch 2015 Gut 64:894,high,partC_catalogue
+IL17A,driver,clinical,PROTECTIVE: anti-IL-17A secukinumab worsened Crohn's disease versus placebo; trial stopped.,Hueber 2012 Gut,high,partC_catalogue
+IL6R,driver,clinical,Tocilizumab (anti-IL-6R) gave higher clinical response than placebo in a pilot Crohn's RCT.,Ito 2004 Gastroenterology,medium,partC_catalogue
+IRF5,driver,genetic,7q32 UC GWAS locus; IRF5 drives inflammatory macrophage polarisation.,Anderson 2011 Nat Genet (PMID 21297633),high,partC_catalogue
+IRF8,driver,genetic,16q24 IBD GWAS locus; myeloid lineage transcription factor.,Jostins 2012 Nature doi:10.1038/nature11582,medium,partC_catalogue
+TNFRSF6B,driver,genetic,"20q13 locus found in paediatric-onset IBD; decoy receptor DcR3 for FasL, LIGHT and TL1A.",Kugathasan 2008 Nat Genet (PMID 18758464),medium,partC_catalogue
+TNFRSF14,unclear,genetic,1p36 UC GWAS locus (TNFRSF14/MMEL1); HVEM-deficient mice develop accelerated colitis.,Anderson 2011 Nat Genet (PMID 21297633); Steinberg 2008 J Exp Med,medium,partC_catalogue
+TNFRSF9,unclear,genetic,"1p36 IBD locus rs35675666 (TNFRSF9, 4-1BB).",Jostins 2012 Nature doi:10.1038/nature11582,medium,partC_catalogue
+TNFRSF4,unclear,genetic,"1p36 IBD locus rs12103 (TNFRSF18/TNFRSF4); anti-OX40 KHK4083 completed phase 2 UC, efficacy not reported.",Jostins 2012 Nature doi:10.1038/nature11582; NCT02647866,medium,partC_catalogue;also_clinical
+TNFRSF18,unclear,genetic,1p36 IBD locus rs12103 (TNFRSF18/TNFRSF4); GITR costimulatory receptor.,Jostins 2012 Nature doi:10.1038/nature11582,medium,partC_catalogue
+ICOSLG,driver,genetic,PROTECTIVE: 21q22 Crohn's locus; risk allele reduces ICOSL-dependent cytokine amplification in myeloid cells.,Barrett 2008 Nat Genet (PMC2574810); Hedl 2014 Immunity,medium,partC_catalogue
+CCR6,driver,genetic,6q27 Crohn's GWAS locus; receptor for CCL20 guiding Th17/Treg homing.,Barrett 2008 Nat Genet (PMC2574810),high,partC_catalogue
+CCR9,unclear,clinical,CCR9 antagonist vercirnon failed phase 3 induction in Crohn's (SHIELD-1). Verified: VERCIRNON targets it and reached PHASE1 in IBD.,Feagan 2015 Aliment Pharmacol Ther; NCT NCT01611805,high,partC_catalogue;amass_trial_verified
+CCR7,driver,genetic,Coding variant associated with Crohn's by exome sequencing.,Sazonovs 2022 Nat Genet (PMC9700438),high,partC_catalogue
+CX3CR1,driver,genetic,PROTECTIVE: missense T280M linked to impaired antifungal responses and extensive Crohn's; receptor maintains gut macrophage function.,Leonardi 2018 Science,medium,partC_catalogue
+CX3CL1,unclear,clinical,Anti-fractalkine E6011: 40% response in open-label phase 1/2 Crohn's; later placebo-controlled induction trial did not show efficacy.,Matsuoka 2021 (PMID 33599356); EudraCT 2018-002109-70,high,partC_catalogue
+ERAP2,unclear,genetic,5q15 Crohn's GWAS locus (ERAP2/LNPEP); antigen-processing aminopeptidase.,Franke 2010 Nat Genet (PMC3299551),medium,partC_catalogue
+NKX2-3,driver,genetic,10q24 IBD GWAS locus; transcription factor for gut lymphoid tissue and MAdCAM-1 expression.,Parkes 2007 Nat Genet,high,partC_catalogue
+ZNF365,unclear,genetic,10q21 Crohn's GWAS locus; function in gut unknown.,Barrett 2008 Nat Genet (PMC2574810),medium,partC_catalogue
+ORMDL3,unclear,genetic,17q12-21 IBD locus (ORMDL3/GSDMB/IKZF3) shared with asthma; causal gene debated.,Barrett 2008 Nat Genet (PMC2574810),medium,partC_catalogue
+GSDMB,driver,genetic,PROTECTIVE: 17q12 locus; IBD-associated coding variants impair GSDMB-dependent epithelial restitution.,Rana 2022 Cell,medium,partC_catalogue
+ECM1,driver,genetic,Nonsynonymous ECM1 variants associated with UC (1q21).,Fisher 2008 Nat Genet,high,partC_catalogue
+CDH1,driver,genetic,16q22 UC GWAS locus; E-cadherin epithelial barrier gene.,Barrett 2009 Nat Genet,high,partC_catalogue
+LAMB1,driver,genetic,7q31 UC GWAS locus; laminin beta-1 of the epithelial basement membrane.,Barrett 2009 Nat Genet,high,partC_catalogue
+MUC1,unclear,genetic,1q22 Crohn's GWAS locus (MUC1/SCAMP3).,Franke 2010 Nat Genet (PMC3299551),medium,partC_catalogue
+BACH2,driver,genetic,PROTECTIVE: 6q15 Crohn's GWAS locus; BACH2 haploinsufficiency causes immunodeficiency with colitis.,Franke 2010 Nat Genet (PMC3299551); Afzali 2017 Nat Immunol,medium,partC_catalogue
+REL,driver,genetic,2p16 IBD GWAS locus; c-Rel NF-kB subunit needed for IL-12/IL-23 production.,Franke 2010 Nat Genet (PMC3299551),medium,partC_catalogue
+RELA,driver,genetic,Coding variant associated with Crohn's by exome sequencing; RELA haploinsufficiency causes mucocutaneous ulceration.,Sazonovs 2022 Nat Genet (PMC9700438); Badran 2017 J Exp Med,high,partC_catalogue
+CREM,unclear,genetic,10p11 Crohn's GWAS locus (CREM/CUL2).,Franke 2010 Nat Genet (PMC3299551),medium,partC_catalogue
+SLC22A4,unclear,genetic,5q31 IBD5 haplotype; OCTN1 L503F functional variant associated with Crohn's; causal gene at locus unresolved.,Peltekova 2004 Nat Genet,medium,partC_catalogue
+GNA12,driver,genetic,7p22 UC GWAS locus; G-alpha-12 regulates epithelial tight junctions.,Anderson 2011 Nat Genet (PMID 21297633),high,partC_catalogue
+DAP,unclear,genetic,"5p15 UC GWAS locus; death-associated protein, an autophagy regulator.",Anderson 2011 Nat Genet (PMID 21297633),high,partC_catalogue
+LSP1,unclear,genetic,11p15 UC GWAS locus; leukocyte-specific protein 1.,Anderson 2011 Nat Genet (PMID 21297633),high,partC_catalogue
+NOS2,unclear,genetic,17q11 IBD locus rs2945412 (LGALS9/NOS2); iNOS is strongly induced in inflamed epithelium.,Jostins 2012 Nature doi:10.1038/nature11582,medium,partC_catalogue
+IKZF1,unclear,genetic,7p12 Crohn's GWAS locus; Ikaros lymphoid transcription factor.,Franke 2010 Nat Genet (PMC3299551),medium,partC_catalogue
+ZMIZ1,unclear,genetic,10q22 Crohn's GWAS locus; transcriptional co-regulator.,Franke 2010 Nat Genet (PMC3299551),medium,partC_catalogue
+UBE2L3,unclear,genetic,22q11 Crohn's GWAS locus (YDJC/UBE2L3); E2 enzyme regulating NF-kB through LUBAC.,Franke 2010 Nat Genet (PMC3299551),medium,partC_catalogue
+CD6,driver,genetic,11q12 Crohn's GWAS locus (CD6/CD5); T-cell costimulatory receptor.,Jostins 2012 Nature doi:10.1038/nature11582,medium,partC_catalogue
+TAGAP,driver,genetic,6q25 Crohn's locus; rare protective coding variant found by exome sequencing.,Sazonovs 2022 Nat Genet (PMC9700438),high,partC_catalogue
+RNF186,driver,genetic,1p36 UC locus; protein-truncating variant R179X protects against UC.,Rivas 2016 Nat Commun,high,partC_catalogue
+ADCY7,driver,genetic,Missense D439E in adenylate cyclase 7 roughly doubles UC risk.,Luo 2017 Nat Genet,high,partC_catalogue
+PLCG2,driver,genetic,Likely causal missense variant at new IBD locus; PLCG2 mutations cause immune dysregulation with enterocolitis.,de Lange 2017 Nat Genet (PMC5289481),high,partC_catalogue
+SLAMF8,driver,genetic,Likely causal missense G99S associated with Crohn's; negative regulator of myeloid inflammation.,de Lange 2017 Nat Genet (PMC5289481),high,partC_catalogue
+ITGAL,driver,genetic,16p11 IBD locus with immune-stimulus eQTL on ITGAL (LFA-1); efalizumab gave responses in open-label Crohn's pilot.,de Lange 2017 Nat Genet (PMC5289481); James 2011 Dig Dis Sci,medium,partC_catalogue;also_clinical
+ITGB8,driver,genetic,New IBD locus with immune-stimulus eQTL on ITGB8; alpha-v-beta-8 on dendritic cells activates TGF-beta.,de Lange 2017 Nat Genet (PMC5289481),high,partC_catalogue
+INAVA,driver,genetic,"PROTECTIVE: 1q32 locus (C1orf106); risk coding variant destabilises the protein, weakening epithelial junctions.",Mohanan 2018 Science; Rivas 2011 Nat Genet,medium,partC_catalogue
+CALCOCO2,driver,genetic,NDP52 missense variant associated with Crohn's by exome sequencing; selective autophagy adaptor.,Ellinghaus 2013 Gastroenterology,medium,partC_catalogue
+GPR65,driver,genetic,PROTECTIVE: 14q31 locus; risk missense I231L impairs lysosomal function and bacterial clearance; Gpr65-deficient mice more colitis-prone.,Lassen 2016 Immunity,medium,partC_catalogue
+XBP1,driver,genetic,PROTECTIVE: rare XBP1 variants and 22q12 association with IBD; epithelial Xbp1 deletion causes spontaneous enteritis.,Kaser 2008 Cell,high,partC_catalogue
+HGFAC,driver,genetic,Coding variant associated with Crohn's by exome sequencing; protease activating HGF and MSP (MST1).,Sazonovs 2022 Nat Genet (PMC9700438),high,partC_catalogue
+PDLIM5,driver,genetic,Coding variant associated with Crohn's by exome sequencing; cytoskeletal adaptor in mesenchymal cells.,Sazonovs 2022 Nat Genet (PMC9700438),high,partC_catalogue
+PTAFR,driver,genetic,Coding variant associated with Crohn's by exome sequencing; platelet-activating factor receptor.,Sazonovs 2022 Nat Genet (PMC9700438),high,partC_catalogue
+SDF2L1,driver,genetic,Coding variant associated with Crohn's by exome sequencing; ER stress chaperone component.,Sazonovs 2022 Nat Genet (PMC9700438),high,partC_catalogue
+ATG4C,driver,genetic,Coding variant plus burden of very rare variants associated with Crohn's; autophagy protease.,Sazonovs 2022 Nat Genet (PMC9700438),high,partC_catalogue
+DOK2,driver,genetic,Coding variant recalled as associated with Crohn's by exome sequencing; gene not confirmed in search snippets.,Sazonovs 2022 Nat Genet (PMC9700438),medium,partC_catalogue
+SLC26A3,driver,genetic,PROTECTIVE: UC GWAS locus in Japanese; loss causes congenital chloride diarrhoea with raised IBD risk.,Asano 2009 Nat Genet (PMID 19915573),medium,partC_catalogue
+LRBA,driver,genetic,PROTECTIVE: LRBA deficiency causes immune dysregulation with early-onset enteropathy/colitis; responds to abatacept.,Lopez-Herrera 2012 Am J Hum Genet; Lo 2015 Science,high,partC_catalogue
+WAS,driver,genetic,PROTECTIVE: Wiskott-Aldrich syndrome includes early-onset colitis; WASP-deficient mice develop colitis.,Uhlig 2014 Gastroenterology 147:990,high,partC_catalogue
+NCF1,driver,genetic,PROTECTIVE: p47phox deficiency (chronic granulomatous disease) causes Crohn's-like colitis.,Uhlig 2014 Gastroenterology 147:990,high,partC_catalogue
+CYBA,driver,genetic,PROTECTIVE: p22phox deficiency (chronic granulomatous disease) causes Crohn's-like colitis.,Uhlig 2014 Gastroenterology 147:990,high,partC_catalogue
+CYBC1,driver,genetic,"PROTECTIVE: loss of EROS/CYBC1 abolishes NADPH oxidase, causing CGD with colitis (Icelandic founder variant).",Arnadottir 2018 Nat Commun,medium,partC_catalogue
+G6PC3,driver,genetic,PROTECTIVE: G6PC3 deficiency causes congenital neutropenia with Crohn's-like disease.,Uhlig 2014 Gastroenterology 147:990,medium,partC_catalogue
+SLC37A4,driver,genetic,PROTECTIVE: glycogen storage disease 1b causes neutrophil dysfunction with Crohn's-like colitis; improved by empagliflozin.,Uhlig 2014 Gastroenterology 147:990; Wortmann 2020 Blood,medium,partC_catalogue
+STXBP2,driver,genetic,PROTECTIVE: STXBP2 deficiency (familial HLH type 5) can present with early-onset colitis.,Uhlig 2014 Gastroenterology 147:990,medium,partC_catalogue
+ADAM17,driver,genetic,PROTECTIVE: ADAM17 deletion causes neonatal inflammatory skin and bowel disease.,Blaydon 2011 N Engl J Med,high,partC_catalogue
+EGFR,driver,genetic,PROTECTIVE: EGFR loss causes neonatal skin and bowel inflammation; EGF enemas induced remission in left-sided UC.,Campbell 2014 J Invest Dermatol; Sinha 2003 N Engl J Med,medium,partC_catalogue;also_clinical
+GUCY2C,driver,genetic,Activating GUCY2C mutation causes familial diarrhoea syndrome with increased Crohn's disease.,Fiskerstrand 2012 N Engl J Med,high,partC_catalogue
+SLC9A3,driver,genetic,"PROTECTIVE: NHE3 loss causes congenital sodium diarrhoea, with IBD developing in some patients.",Janecke 2015 Hum Mol Genet,medium,partC_catalogue
+NPC1,driver,genetic,PROTECTIVE: Niemann-Pick C1 mutations impair NOD2-dependent autophagy and cause Crohn's-like granulomatous colitis.,Schwerd 2017 Gut,medium,partC_catalogue
+HPS1,driver,genetic,PROTECTIVE: Hermansky-Pudlak syndrome type 1 causes granulomatous Crohn's-like colitis.,Uhlig 2014 Gastroenterology 147:990,high,partC_catalogue
+TGFBR1,driver,genetic,PROTECTIVE: Loeys-Dietz syndrome (TGFBR1/2 mutations) carries increased early-onset IBD risk.,Naviglio 2014 J Crohns Colitis,medium,partC_catalogue
+TGFBR2,driver,genetic,PROTECTIVE: Loeys-Dietz syndrome (TGFBR1/2 mutations) carries increased early-onset IBD risk; also the fibrosis receptor.,Naviglio 2014 J Crohns Colitis,medium,partC_catalogue
+CASP8,driver,genetic,PROTECTIVE: caspase-8 deficiency causes very-early-onset IBD; epithelial Casp8 loss causes necroptotic ileitis in mice.,Lehle 2019 Gastroenterology; Gunther 2011 Nature,medium,partC_catalogue
+RBCK1,driver,genetic,PROTECTIVE: HOIL-1 deficiency causes autoinflammation with IBD-like colitis.,Boisson 2012 Nat Immunol,medium,partC_catalogue
+SKIV2L,driver,genetic,PROTECTIVE: trichohepatoenteric syndrome with infantile IBD-like enteropathy.,Fabre 2012 Am J Hum Genet,medium,partC_catalogue
+TTC37,driver,genetic,PROTECTIVE: trichohepatoenteric syndrome with infantile IBD-like enteropathy.,Hartley 2010 Gastroenterology,medium,partC_catalogue
+MVK,driver,genetic,PROTECTIVE: mevalonate kinase deficiency can present as severe neonatal-onset colitis responsive to IL-1 blockade.,Levy 2013 Pediatrics,medium,partC_catalogue
+BTK,driver,genetic,PROTECTIVE: X-linked agammaglobulinaemia is associated with Crohn's-like enteropathy. Verified: RITLECITINIB (an approved drug) targets it and reached PHASE3 in IBD.,Uhlig 2014 Gastroenterology 147:990; NCT EUCTR2021-003702-42-ES,high,partC_catalogue;amass_trial_verified;also_clinical
+CD40LG,driver,genetic,PROTECTIVE: CD40 ligand deficiency (hyper-IgM syndrome) is associated with IBD-like colitis.,Uhlig 2014 Gastroenterology 147:990,medium,partC_catalogue
+ARPC1B,driver,genetic,PROTECTIVE: ARPC1B deficiency causes immunodeficiency with early-onset colitis and platelet defects.,Kahr 2017 Nat Commun,medium,partC_catalogue
+ALPI,driver,genetic,PROTECTIVE: biallelic loss of intestinal alkaline phosphatase causes IBD; the enzyme detoxifies luminal LPS.,Parlato 2018 EMBO Mol Med,medium,partC_catalogue
+ANKZF1,driver,genetic,PROTECTIVE: ANKZF1 loss-of-function mutations found in infantile-onset IBD; mitochondrial stress response.,van Haaften-Visser 2017 J Biol Chem,medium,partC_catalogue
+SYK,driver,genetic,Gain-of-function SYK variants cause immune dysregulation with intestinal inflammation in humans and mice.,Wang 2021 Nat Genet,medium,partC_catalogue
+IL37,driver,genetic,PROTECTIVE: IL37 loss-of-function found in infantile-onset IBD; anti-inflammatory IL-1 family cytokine.,Zhang 2021 Proc Natl Acad Sci USA,medium,partC_catalogue
+NLRC4,driver,genetic,Gain-of-function NLRC4 mutations cause infantile enterocolitis with macrophage activation and very high IL-18.,Romberg 2014 Nat Genet; Canna 2014 Nat Genet,high,partC_catalogue
+DUOX2,driver,genetic,PROTECTIVE: loss-of-function DUOX2 variants found in very-early-onset IBD; epithelial hydrogen peroxide defence.,Hayes 2015 Cell Mol Gastroenterol Hepatol,medium,partC_catalogue
+NOX1,driver,genetic,PROTECTIVE: loss-of-function NOX1 variants in very-early-onset IBD impair epithelial ROS-dependent host defence.,Hayes 2015 Cell Mol Gastroenterol Hepatol; Schwerd 2018 Mucosal Immunol,medium,partC_catalogue
+IL2RB,driver,genetic,PROTECTIVE: IL2RB deficiency causes Treg failure with early-onset autoimmune enteropathy. Verified: DACLIZUMAB (an approved drug) targets it and reached PHASE2 in IBD.,Zhang 2019 J Exp Med; NCT NCT00073047,high,partC_catalogue;amass_trial_verified;also_clinical
+SLCO2A1,driver,genetic,PROTECTIVE: loss of this prostaglandin transporter causes chronic enteropathy (CEAS) mimicking Crohn's disease.,Umeno 2015 PLoS Genet,medium,partC_catalogue
+ELF4,driver,genetic,PROTECTIVE: X-linked ELF4 deficiency causes IBD-like mucosal autoinflammation.,Tyler 2021 Nat Immunol,medium,partC_catalogue
+IL18,driver,clinical,"Drives NLRC4 gain-of-function enterocolitis; anti-IL-18 GSK1070806 Crohn's phase 1b/2 enrolled few patients, efficacy unreported.",ISRCTN11093445; NCT03681067,medium,partC_catalogue
+TLR9,unclear,clinical,CONTEXT: TLR9 agonist cobitolimod was positive in phase 2b UC (CONDUCT) but phase 3 CONCLUDE stopped for futility. Verified: COBITOLIMOD targets it and reached PHASE3 in IBD.,Atreya 2020 Lancet Gastroenterol Hepatol; NCT04985968; NCT NCT01493960,high,partC_catalogue;amass_trial_verified
+S1PR5,driver,clinical,Co-target with S1PR1 of ozanimod and etrasimod (approved for UC); S1PR1 drives the lymphocyte-trafficking effect. Verified: ETRASIMOD (an approved drug) targets it and reached PHASE3 in IBD.,Sandborn 2021 N Engl J Med (True North); NCT NCT04176588,high,partC_catalogue;amass_trial_verified;also_clinical
+S1PR4,unclear,clinical,Targeted with S1PR1/5 by etrasimod (approved for UC); own contribution to efficacy unclear. Verified: ETRASIMOD (an approved drug) targets it and reached PHASE3 in IBD.,Sandborn 2023 Lancet (ELEVATE UC); NCT NCT04176588,high,partC_catalogue;amass_trial_verified;also_clinical
+ITGAE,unclear,clinical,"Alpha-E integrin: etrolizumab blocks alpha4beta7 and alphaEbeta7; mixed phase 3 results, development stopped.",Peyrin-Biroulet 2022 Lancet Gastroenterol Hepatol (HICKORY),medium,partC_catalogue
+ITGB1,driver,clinical,"Pairs with alpha4 as VLA-4, blocked by natalizumab (approved for Crohn's). Verified: NATALIZUMAB (an approved drug) targets it and reached PHASE3 in IBD.",Sandborn 2005 N Engl J Med (ENACT); NCT NCT00078611,high,partC_catalogue;amass_trial_verified;also_clinical
+KLRK1,unclear,clinical,Anti-NKG2D tesnatilimab showed no dose-response in phase 2b Crohn's (TRIDENT); development stopped.,Allez 2017 Gut 66:1918; PMID 36939629,high,partC_catalogue
+CD3E,unclear,clinical,Anti-CD3 visilizumab was ineffective for severe steroid-refractory UC. Verified: VISILIZUMAB targets it and reached PHASE3 in IBD.,Sandborn 2010 Gut; NCT NCT00502294,high,partC_catalogue;amass_trial_verified
+MS4A1,unclear,clinical,Rituximab (anti-CD20) showed no significant benefit in steroid-resistant UC.,Leiper 2011 Gut,medium,partC_catalogue
+PPARG,driver,clinical,PROTECTIVE: agonist rosiglitazone was effective in mild-moderate UC; PPAR-gamma mediates mesalazine action. Verified: MESALAMINE (an approved drug) targets it and reached PHASE3 in IBD.,Lewis 2008 Gastroenterology; Rousseaux 2005 J Exp Med; NCT NCT00984568,high,partC_catalogue;amass_trial_verified;also_clinical
+NR3C1,driver,clinical,"PROTECTIVE: glucocorticoid receptor, agonised by prednisolone and budesonide, standard induction therapy for IBD. Verified: PREDNISOLONE (an approved drug) targets it and reached PHASE3 in IBD.",Truelove 1955 Br Med J; NCT NCT00984568,high,partC_catalogue;amass_trial_verified;also_clinical
+PPP3CA,driver,clinical,"Calcineurin catalytic subunit inhibited by ciclosporin and tacrolimus, effective in severe or refractory UC.",Lichtiger 1994 N Engl J Med; Ogata 2006 Gut,high,partC_catalogue
+GLP2R,unclear,clinical,PROTECTIVE: GLP-2 analogue teduglutide gave higher remission rates than placebo in a phase 2 Crohn's pilot.,Buchman 2010 Inflamm Bowel Dis,medium,partC_catalogue
+AHR,driver,clinical,PROTECTIVE: AHR agonist indigo naturalis induced response in active UC (RCT); AHR supports IL-22 and barrier function.,Naganuma 2018 Gastroenterology,medium,partC_catalogue
+EGLN1,unclear,clinical,"Gut-targeted HIF stabiliser GB004 (prolyl hydroxylase inhibitor, target recalled) missed all endpoints in phase 2 UC (SHIFT-UC).",NCT04556383; ir.gossamerbio.com/news-releases/news-release-details/gossamer-bio-announces-gb004-topline-results-phase-2-shift-uc,medium,partC_catalogue
+LANCL2,unclear,clinical,PROTECTIVE: LANCL2 agonist omilancor (BT-11) gave an inconsistently reported remission signal in phase 2 UC; phase 3 PACIFY started.,NCT03861143,medium,partC_catalogue
+DHODH,unclear,clinical,DHODH inhibitor vidofludimus calcium missed induction primary endpoint in phase 2 UC (CALDOSE-1); maintenance remission signal.,NCT03341962,high,partC_catalogue
+CRBN,unclear,clinical,Thalidomide (cereblon ligand) induced remission in a refractory paediatric Crohn's RCT; cereblon dependence in IBD unproven. Verified: THALIDOMIDE (an approved drug) targets it and reached PHASE3 in IBD.,Lazzerini 2013 JAMA; NCT NCT00720538,high,partC_catalogue;amass_trial_verified;also_clinical
+CSF3,unclear,clinical,PROTECTIVE: G-CSF (filgrastim) gave responses in small open-label Crohn's studies; no controlled confirmation.,Korzenik 2005 Aliment Pharmacol Ther,medium,partC_catalogue
+CCL25,unclear,clinical,"Ligand of CCR9, whose antagonist vercirnon failed phase 3 in Crohn's (SHIELD-1).",Feagan 2015 Aliment Pharmacol Ther,medium,partC_catalogue
+CCL2,driver,genetic,17q12 CCL2/CCL7 Crohn's GWAS locus (rs3091315); CCL2-CCR2 axis recruits inflammatory monocytes in mouse colitis.,Franke 2010 Nat Genet (PMC3299551),medium,
+OSMR,driver,clinical,5p13 IBD locus; OSM-OSMR drives stromal inflammation; anti-OSMR vixarelimab in phase 2 UC.,DrugCore VIXARELIMAB (PHASE2),high,also_clinical;amass_trial_verified
+CCL8,response,none,IFN-inducible monocyte chemokine; adjacent to 17q12 CCL2/CCL7 locus but not a named candidate.,,medium,
+MMP3,driver,experimental,Stromelysin-1 mediates T cell-driven mucosal injury in human fetal gut explants; also a downstream tissue-damage effector.,Pender 1997 J Immunol,medium,
+CXCL10,unclear,clinical,Eldelumab (anti-IP-10) missed primary endpoint in phase 2b UC; canonical IFN-induced chemokine.,Sandborn 2016 J Crohns Colitis (PMID 26721935),high,
+TREM1,driver,experimental,TREM-1 blockade attenuates mouse colitis; blocking antibody CEL383 entered phase 1 (healthy volunteers) for IBD.,Schenk 2007 J Clin Invest (jci.org/articles/view/30602),high,
+FCGR3A,unclear,genetic,Lies in 1q23 FCGR2A UC locus; FCGR3A-158V/V linked to better infliximab biological response; not an established risk gene.,Louis 2004 Aliment Pharmacol Ther,medium,
+FPR1,unclear,experimental,Annexin A1-FPR1 signalling promotes epithelial wound repair; likely protective rather than pathogenic.,Leoni 2013 J Clin Invest,medium,
+NAMPT,driver,experimental,NAMPT inhibitor FK866 ameliorates DSS colitis; but myeloid Nampt deletion reported to worsen colitis.,Gerner 2018 Gut (PMID 28877980),medium,
+LAP3,response,none,IFN-gamma-inducible aminopeptidase.,,medium,
+TLR2,unclear,experimental,TLR2 preserves epithelial barrier and limits colitis in mice; protective.,Cario 2007 Gastroenterology,medium,
+TNFSF15,driver,clinical,"TL1A: 9q32 GWAS locus; tulisokibart met its endpoint in phase 2 UC (NEJM 2024) and is in phase 3, with duvakitug and afimkibart also phase 3.",PMID 39321363,high,also_clinical;amass_trial_verified
+PARP14,response,none,Interferon-stimulated gene.,,medium,
+TNFRSF1A,driver,genetic,"12p13 Crohn's locus rs7954567 (CD27/TNFRSF1A/LTBR); TNFR1 transduces TNF, the target of approved anti-TNF antibodies.",Liu 2015 Nat Genet (PMC4881818),high,also_clinical
+SLC2A3,response,none,Glucose transporter induced by hypoxia and inflammation; metabolic response.,,medium,
+PARP9,response,none,Interferon-stimulated gene.,,medium,
+IL1R1,driver,genetic,2q12 IBD locus rs917997; IL-1R drives fibroblast neutrophil-recruiting programme; anakinra stopped for futility in acute severe UC (IASO).,Friedrich 2021 Nat Med doi:10.1038/s41591-021-01520-5; ISRCTN43717130,high,also_clinical
+IL7R,driver,genetic,UC GWAS locus (IL7R); anti-IL-7R lusvertikimab met primary endpoint in phase 2 UC (CoTikiS).,Anderson 2011 Nat Genet (PMID 21297633); NCT04882007,high,also_clinical
+FCGR1A,response,none,"IFN-gamma-induced CD64; activity marker, although Fc-gamma receptor signalling can amplify IL-1beta.",,medium,
+ICAM1,unclear,clinical,Alicaforsen (ICAM-1 antisense) failed placebo-controlled Crohn's trials; gene sits in 19p13 TYK2/ICAM1 GWAS locus.,PMID 28670932; Franke 2010 Nat Genet (PMC3299551),high,
+LILRA2,response,none,Activating leukocyte Ig-like receptor; myeloid marker.,,low,
+IL12RB1,driver,clinical,"Receptor chain for the IL-12/23 p40 subunit, the target of ustekinumab (approved CD and UC).",Feagan 2016 N Engl J Med (UNITI),high,
+SPHK1,driver,experimental,"Sphk1-deficient mice protected from DSS colitis; makes S1P, whose receptors are targeted by ozanimod/etrasimod.",Snider 2009 FASEB J,medium,
+PTGS1,unclear,experimental,COX-1-deficient mice more susceptible to DSS; NSAIDs can trigger flares; protective. Verified: MESALAMINE (an approved drug) targets it and reached PHASE3 in IBD.,Morteau 2000 J Clin Invest; NCT NCT00984568,high,amass_trial_verified;also_clinical
+IL18R1,driver,genetic,2q12 IBD locus rs917997 (IL18RAP/IL18R1/IL1R1/IL1RL1); IL-18 signalling promotes colitis in mice.,Jostins 2012 Nature doi:10.1038/nature11582; Nowarski 2015 Cell,medium,
+TAP1,response,none,Antigen-presentation machinery; IFN-induced.,,medium,
+IL32,unclear,none,"Cytokine elevated in IBD mucosa; no rodent orthologue, causal role untested.",,low,
+CXCL8,unclear,experimental,Ligand of CXCR1/2 (UC locus IL8RA-IL8RB); CXCR2 antagonist ameliorates mouse colitis; chemokine itself is an effector.,Anderson 2011 Nat Genet (PMID 21297633); PMC7540107,medium,
+IL7,driver,clinical,IL-7 transgenic mice develop colitis; its receptor is targeted by lusvertikimab (positive phase 2 UC).,Watanabe 1998 J Exp Med; NCT04882007,high,
+GPBAR1,driver,experimental,"TGR5 bile-acid receptor is protective: knockout worsens colitis, agonists attenuate it (agonism, not inhibition).",Cipriani 2011 PLoS One,medium,
+CXCL9,response,none,Canonical IFN-gamma-induced chemokine.,,medium,
+TNFSF10,response,none,TRAIL; IFN-induced.,,medium,
+CD300E,response,none,Monocyte activating receptor; infiltration marker.,,low,
+TNFAIP3,driver,genetic,6q23 IBD locus rs6920220; A20 haploinsufficiency causes early-onset autoinflammation; loss-of-function is pathogenic (not an inhibition target).,Jostins 2012 Nature doi:10.1038/nature11582,high,
+TNFRSF10B,unclear,none,TRAIL death receptor; no IBD-specific causal evidence.,,low,
+IFNGR2,unclear,genetic,21q22 IBD locus rs2284553 (IFNGR2/IFNAR1); anti-IFN-gamma fontolizumab had limited efficacy in Crohn's.,Jostins 2012 Nature doi:10.1038/nature11582,medium,
+VCAM1,driver,clinical,Endothelial ligand of alpha4beta1 integrin; interaction blocked by natalizumab (approved for Crohn's).,Sandborn 2005 N Engl J Med (ENACT),high,
+SIK3,unclear,clinical,SIK2/3 inhibitor GLPG3970 did not separate from placebo on Mayo score in phase 2a UC; endoscopic signal.,NCT04577794,medium,
+IL27,driver,genetic,"16p11 early-onset IBD locus near IL27 (rs8049439); direction uncertain, possibly protective.",Imielinski 2009 Nat Genet (PMID 19915574),medium,
+MMP19,unclear,none,Matrix metalloproteinase; no IBD-specific causal evidence.,,low,
+JAK3,driver,clinical,Tofacitinib (JAK1/3) approved for UC; ritlecitinib (JAK3/TEC) effective in phase 2b UC. Verified: FILGOTINIB (an approved drug) targets it and reached PHASE3 in IBD.,Sandborn 2017 N Engl J Med (OCTAVE); PMID 36623678; NCT NCT02914522,high,amass_trial_verified;also_clinical
+LRRK2,driver,genetic,Crohn's GWAS locus 12q12; coding risk variant N2081D; knock-in mice more colitis-prone.,Hui 2018 Sci Transl Med; jci.org/articles/view/190017,high,
+LDHA,response,none,Glycolytic enzyme; hypoxia/metabolic response.,,medium,
+TYMP,response,none,IFN/TNF-inducible thymidine phosphorylase.,,medium,
+NR4A2,unclear,none,Immediate-early nuclear receptor; stress-induced.,,low,
+IL1B,driver,clinical,IL-1beta drives chronic colitis in mice and fibroblast activation in non-responders; IL-1R antagonist anakinra failed in ASUC (IASO). Verified: LUTIKIZUMAB targets it and reached PHASE2 in IBD.,Friedrich 2021 Nat Med doi:10.1038/s41591-021-01520-5; ISRCTN43717130; NCT NCT06548542,high,amass_trial_verified
+TGFB1,driver,genetic,Biallelic TGFB1 loss causes infantile IBD (protective role); also the central pro-fibrotic cytokine in strictures.,Kotlarz 2018 Nat Genet (PMID 29483653),high,
+SLC20A1,response,none,Phosphate transporter; generic metabolic gene.,,low,
+STAT1,unclear,genetic,2q32 IBD locus rs1517352 (STAT1/STAT4); downstream of JAK inhibitors but also the core ISG transcription factor.,Jostins 2012 Nature doi:10.1038/nature11582,medium,
+GBP1,response,none,Interferon-stimulated gene.,,medium,
+TAP2,response,none,Antigen-presentation machinery; IFN-induced.,,medium,
+TRPC4,unclear,none,Cation channel; no IBD-specific causal evidence.,,low,
+CCR2,driver,experimental,Ccr2-deficient mice protected from DSS colitis; mediates inflammatory monocyte recruitment to gut.,Andres 2000 J Immunol; Zigmond 2012 Immunity,medium,
+RIPK2,driver,genetic,"8q21 Crohn's locus rs7015630; NOD2 signalling kinase; RIPK2 inhibitors (BI 706321, OD-001) in clinical trials.",Jostins 2012 Nature doi:10.1038/nature11582; healio.com/news/gastroenterology/20261112/first-in-class-therapy-improves-clinical-remission-in-ulcerative-colitis,high,also_clinical
+FAS,unclear,none,Death receptor; epithelial apoptosis implicated but no targeted IBD evidence.,,low,
+CD40,driver,genetic,20q13 IBD locus rs1569723 (CD40/MMP9/PLTP); anti-CD40 ch5D12 gave responses in open-label phase 1/2a Crohn's.,Jostins 2012 Nature doi:10.1038/nature11582; Kasran 2005 Aliment Pharmacol Ther,high,also_clinical
+TRIM21,response,none,Interferon-stimulated gene.,,medium,
+PML,response,none,Interferon-stimulated gene.,,medium,
+PIK3CB,unclear,none,PI3K p110-beta; no IBD-specific evidence.,,low,
+IL4R,unclear,clinical,"IL-13 blockade (tralokinumab, anrukinzumab) failed in UC; dupilumab phase 2 in eosinophilic UC ongoing (NCT05731128).",Danese 2015 Gut; Reinisch 2015 Gut 64:894,high,
+NLRP3,driver,experimental,Inflammasome sensor; Nlrp3-deficient mice show conflicting DSS phenotypes (protected versus worse).,Bauer 2010 Gut; Zaki 2010 Immunity,medium,
+PSME2,response,none,Immunoproteasome activator; IFN-induced.,,medium,
+IL6ST,driver,clinical,gp130; trans-signalling inhibitor olamkicept (sgp130Fc) improved clinical response in phase 2 UC; recalled 5q11 GWAS locus unverified.,Zhang 2023 JAMA (jamanetwork.com/journals/jama/article-abstract/2802060),high,
+CTSB,unclear,experimental,Cathepsin B/L inhibition reported to reduce DSS colitis; not verified.,,low,
+CASP4,unclear,experimental,Caspase-11 (mouse orthologue) protects against DSS colitis; non-canonical inflammasome.,Demon 2014 Mucosal Immunol,medium,
+COL7A1,unclear,none,Anchoring-fibril collagen; anti-collagen VII autoantibodies reported in IBD.,,low,
+ISG15,response,none,Interferon-stimulated gene.,,medium,
+GPR183,driver,genetic,"13q32 Crohn's locus rs9557195 (GPR183/GPR18); GPR183 on ILC3 promotes innate colitis, not required in DSS or transfer colitis.",Jostins 2012 Nature doi:10.1038/nature11582; Emgard 2018 Immunity (PMC5772175),high,
+IFITM3,response,none,Interferon-stimulated gene.,,medium,
+C1R,response,none,Complement component upregulated in activated fibroblasts.,,low,
+C5AR1,driver,experimental,C5a receptor antagonist ameliorated TNBS colitis in rats.,Woodruff 2003 J Immunol,medium,
+PTGS2,unclear,experimental,COX-2-deficient mice have worse DSS colitis; PGE2-EP4 axis protective; inflammation-induced. Verified: MESALAMINE (an approved drug) targets it and reached PHASE3 in IBD.,Morteau 2000 J Clin Invest; NCT NCT00984568,high,amass_trial_verified;also_clinical
+TYK2,driver,genetic,19p13 locus rs12720356; deucravacitinib failed phase 2 in UC and CD; brepocitinib (TYK2/JAK1) active in UC. Verified: FILGOTINIB (an approved drug) targets it and reached PHASE3 in IBD.,Franke 2010 Nat Genet (PMC3299551); PMC12137900; NCT NCT02914522,high,also_clinical;amass_trial_verified;also_clinical
+CD80,unclear,clinical,"Abatacept (CTLA4-Ig, blocks CD80/CD86) was ineffective in Crohn's and UC.",Sandborn 2012 Gastroenterology (PMID 22504093),high,
+P2RY2,unclear,none,Purinergic receptor; limited colitis data.,,low,
+IL1R2,unclear,genetic,"UC/IBD GWAS locus 2q11-12 (IL1R2); decoy receptor, so risk direction and druggability unclear.",Anderson 2011 Nat Genet (PMID 21297633),medium,
+PNPLA8,unclear,none,Phospholipase; no IBD evidence.,,low,
+CTSC,unclear,none,Protease activating neutrophil serine proteases; no IBD-specific evidence.,,low,
+ADAM8,unclear,none,Metalloprotease on myeloid cells; no IBD-specific causal evidence.,,low,
+IL10,driver,genetic,GWAS locus 1q32; IL10/IL10R loss causes infantile IBD (protective); recombinant IL-10 lacked efficacy in trials.,Franke 2010 Nat Genet (PMC3299551); Glocker 2010 Lancet,high,
+IFI30,response,none,IFN-gamma-inducible lysosomal thiol reductase; antigen processing.,,medium,
+TRIM22,driver,genetic,TRIM22 variants impairing NOD2 signalling found in very-early-onset IBD; also an ISG.,Li 2016 Gastroenterology (PMID 26836588),medium,
+PLSCR1,response,none,Interferon-stimulated gene.,,medium,
+TRIM25,response,none,Interferon-stimulated gene.,,medium,
+ADGRG3,unclear,none,GPR97 adhesion GPCR on granulocytes; no IBD-specific evidence.,,low,
+CXCR2,driver,genetic,UC GWAS locus IL8RA-IL8RB (CXCR1/CXCR2); CXCR2 antagonist SB225002 ameliorates DSS and TNBS colitis.,Anderson 2011 Nat Genet (PMID 21297633); PMC7540107,medium,
+JAK2,driver,genetic,9p24 JAK2 GWAS locus; inhibited by tofacitinib; signals downstream of IL-12/23 receptors. Verified: FILGOTINIB (an approved drug) targets it and reached PHASE3 in IBD.,Anderson 2011 Nat Genet (PMID 21297633); NCT NCT02914522,high,also_clinical;amass_trial_verified;also_clinical
+CACNA1C,unclear,none,Voltage-gated calcium channel; no IBD evidence.,,low,
+TFPI2,response,none,Protease inhibitor induced in activated stroma.,,low,
+IL15RA,unclear,none,Adjacent to 10p15 IL2RA IBD locus; IFN-inducible; no direct IBD evidence.,,low,
+HIF1A,unclear,experimental,Epithelial HIF-1 is barrier-protective in colitis; myeloid HIF-1 pro-inflammatory; hypoxia response.,Karhausen 2004 J Clin Invest,medium,
+CCR1,unclear,none,Chemokine receptor on myeloid cells; no robust IBD causal evidence.,,low,
+PARP12,response,none,Interferon-stimulated gene.,,medium,
+GBP4,response,none,Interferon-stimulated gene.,,medium,
+CMPK2,response,none,Interferon-stimulated gene.,,medium,
+CD63,response,none,Tetraspanin; activation/degranulation marker.,,low,
+CD83,driver,experimental,PROTECTIVE: soluble CD83 ameliorates experimental colitis; dendritic-cell CD83 knockout worsens DSS colitis.,PMID 24424524; PMID 25204675,high,
+CDK17,unclear,none,Kinase with no IBD evidence.,,low,
+PDPN,response,none,Marker of activated/inflammatory fibroblasts in the ulcer bed.,,low,
+GCH1,response,none,Cytokine-induced BH4 synthesis enzyme.,,low,
+GBP5,response,none,Interferon-stimulated gene.,,medium,
+CD14,response,none,LPS co-receptor; monocyte infiltration marker.,,low,
+CD274,unclear,experimental,PD-L1 restrains gut inflammation: tissue PD-L1 loss worsens colitis; PD-1/PD-L1 blockade causes colitis in patients.,Scandiuzzi 2014 Cell Rep,medium,
+OSM,driver,clinical,OSM blockade attenuates anti-TNF-resistant colitis; high OSM predicts anti-TNF failure; receptor targeted by vixarelimab (phase 2 UC).,West 2017 Nat Med doi:10.1038/nm.4307; NCT06137183,high,
+TNFRSF1B,driver,clinical,"TNFR2, receptor for TNF (target of approved anti-TNF antibodies); specific causal role less defined than TNFR1.",Hanauer 2002 Lancet (ACCENT I),medium,
+BST2,response,none,Interferon-stimulated gene.,,medium,
+SELL,unclear,genetic,Listed with SELP/SELE at a chromosome 1 IBD GWAS locus; L-selectin mediates leukocyte homing; causal gene unresolved.,McGovern 2015 Gastroenterology 149:1163 (table 1),low,
+PTGER4,driver,genetic,5p13.1 Crohn's locus; EP4 deficiency causes severe DSS colitis (protective; agonists explored).,Libioulle 2007 PLoS Genet; Kabashima 2002 J Clin Invest,high,
+IRF2BPL,unclear,none,Transcriptional regulator; no IBD evidence.,,low,
+UBE2L6,response,none,ISG15-conjugating enzyme; interferon-stimulated.,,medium,
+IL2RG,driver,clinical,"Common gamma chain signals via JAK3/JAK1, the targets of tofacitinib (approved UC). Verified: DACLIZUMAB (an approved drug) targets it and reached PHASE2 in IBD.",Sandborn 2017 N Engl J Med (OCTAVE); NCT NCT00073047,high,amass_trial_verified;also_clinical
+TNFRSF10D,unclear,none,TRAIL decoy receptor; no IBD evidence.,,low,
+MTHFD2,response,none,One-carbon metabolism enzyme induced in activated cells; metabolic response.,,low,
+CASP1,unclear,experimental,Caspase-1 deficiency reported both protective and detrimental in DSS colitis.,Siegmund 2001 PNAS; Dupaul-Chicoine 2010 Immunity,medium,
+SLC8A1,unclear,none,Sodium/calcium exchanger; no IBD evidence.,,low,
+F3,response,none,Tissue factor; induced by inflammatory stimuli.,,low,
+DESI1,unclear,none,DeSUMOylase; no IBD evidence.,,low,
+IFITM2,response,none,Interferon-stimulated gene.,,medium,
+PRKCE,unclear,none,PKC-epsilon; no IBD-specific evidence.,,low,
+IRF1,unclear,genetic,Lies in 5q31 IBD5 risk haplotype; IFN-induced transcription factor; causal gene at locus unresolved.,Rioux 2001 Nat Genet,medium,
+PTGIR,unclear,none,Prostacyclin receptor; no IBD-specific evidence.,,low,
+ADAM9,unclear,none,Metalloprotease; no IBD evidence.,,low,
+PDE4B,driver,clinical,PDE4 inhibitors tested in UC: apremilast phase 2 (NCT02289417); tetomilast phase 2 missed primary endpoint.,PMID 17241861; NCT02289417,high,
+PIK3CD,unclear,experimental,p110-delta kinase-dead mice develop colitis; PI3K-delta inhibitor idelalisib causes colitis; protective.,Okkenhaug 2002 Science,medium,
+ADAMTS1,unclear,none,Secreted metalloprotease; no IBD evidence.,,low,
+PARP10,response,none,Interferon-stimulated gene.,,medium,
+EPSTI1,response,none,Interferon-stimulated gene.,,medium,
+CDK14,unclear,none,Kinase with no IBD evidence.,,low,
+FYN,unclear,none,Src-family kinase; no IBD-specific causal evidence.,,low,
+GABBR1,unclear,none,GABA-B receptor in MHC region; no IBD evidence.,,low,
+ITPR1,unclear,none,IP3 receptor; no IBD evidence.,,low,
+RDH10,unclear,none,Retinoic acid synthesis enzyme; no direct IBD evidence.,,low,
+CLEC12A,unclear,none,Inhibitory myeloid lectin implicated in antibacterial autophagy; no direct IBD causal evidence.,,low,
+STK10,unclear,none,Kinase with no IBD evidence.,,low,
+IFITM1,response,none,Interferon-stimulated gene.,,medium,
+CP,response,none,Ceruloplasmin; acute-phase protein.,,medium,
+CXCL3,unclear,none,Neutrophil chemokine co-induced with CXCL1/CXCL8; effector output.,,low,
+STK17A,unclear,none,Kinase with no IBD evidence.,,low,
+IRAK2,unclear,none,TLR/IL-1R signalling kinase; no IBD-specific evidence.,,low,
+SRGN,response,none,"Serglycin; haematopoietic granule proteoglycan, infiltration marker.",,low,
+NOD2,driver,genetic,16q12; loss-of-function variants are the strongest Crohn's disease risk factor.,Hugot 2001 Nature; Ogura 2001 Nature,high,
+STK26,unclear,none,MST4 kinase; no robust IBD evidence.,,low,
+BST1,unclear,none,CD157 ectoenzyme; no IBD-specific evidence.,,low,
+CTSL,unclear,experimental,Cathepsin L inhibition reported to reduce DSS colitis; not verified.,,low,
+ATP1B3,unclear,none,Na/K-ATPase subunit; housekeeping.,,low,
+RNF213,response,none,Interferon-stimulated gene.,,medium,
+VDR,driver,experimental,VDR-deficient mice develop severe colitis (protective; agonism rather than inhibition).,Froicu 2003 Mol Endocrinol,medium,
+ADAMTS9,unclear,none,Secreted metalloprotease; no IBD evidence.,,low,
+TIMP1,unclear,experimental,Timp1 deficiency reported to attenuate fibrosis in chronic DSS colitis; not verified.,,low,
+ZC3HAV1,response,none,Interferon-stimulated gene.,,medium,
+FGF10,unclear,clinical,Repifermin (KGF-2/FGF10) showed no efficacy in a phase 2 UC trial; epithelial repair factor.,Sandborn 2003 Aliment Pharmacol Ther,high,
+CFI,response,none,Complement regulator; acute-phase/stromal response.,,medium,
+STK3,unclear,none,MST2 Hippo kinase; no IBD-specific evidence.,,low,
+IL2RA,driver,genetic,10p15 IL2RA GWAS locus; CD25 deficiency causes IPEX-like enteropathy; anti-CD25 daclizumab ineffective in UC. Verified: DACLIZUMAB (an approved drug) targets it and reached PHASE2 in IBD.,Franke 2010 Nat Genet (PMC3299551); Van Assche 2006 Gut (PMID 16603634); NCT NCT00073047,high,also_clinical;amass_trial_verified;also_clinical
+CD226,driver,genetic,18q22 IBD locus rs727088 (CD226); costimulatory receptor of TIGIT axis; mechanism in gut unproven.,Jostins 2012 Nature doi:10.1038/nature11582,medium,
+TRIM5,response,none,Interferon-stimulated gene.,,medium,
+P2RX7,driver,clinical,P2X7 antagonist AZD9056 improved CDAI but not inflammatory biomarkers in phase 2a Crohn's.,Eser 2015 Inflamm Bowel Dis (PMID 26197451),medium,
+SLC25A37,unclear,none,Mitochondrial iron importer; no IBD evidence.,,low,
+NCF2,driver,genetic,p67phox: CGD causes Crohn's-like colitis; rare R38Q variant enriched in VEO-IBD (loss-of-function is pathogenic).,Muise 2012 Gut (PMC3806486),high,
+VRK2,unclear,none,Kinase with no IBD evidence.,,low,
+HDAC4,unclear,none,Class IIa histone deacetylase; no IBD-specific evidence.,,low,
+TNFRSF11B,unclear,experimental,OPG (RANKL decoy); OPG-Fc improved colitis and bone loss in IL-2-deficient mice; mainly a biomarker.,Ashcroft 2003 Immunity,medium,
+MCOLN2,unclear,none,Endolysosomal channel; no IBD evidence.,,low,
+HCAR3,unclear,none,Human-specific paralogue of HCAR2; no IBD evidence.,,low,
+CXCR4,driver,experimental,CXCR4 antagonist AMD3100 reduced aged-neutrophil accumulation and inflammation in DSS colitis; CXCR4 variant associated with IBD risk.,PMID 42222980; PMID 24687413,medium,
+FAM20C,unclear,none,Secretory pathway kinase; no IBD evidence.,,low,
+ROBO1,unclear,none,Slit receptor; no IBD-specific evidence.,,low,
+IDO1,unclear,experimental,"IFN-induced; IDO inhibition worsens TNBS colitis, so protective feedback rather than driver.",Gurtner 2003 Gastroenterology,medium,
+GRIK1,unclear,none,Glutamate receptor; no IBD evidence.,,low,
+ALPK1,unclear,experimental,Alpk1 limits Helicobacter hepaticus colitis by suppressing IL-12/Th1; protective.,Ryzhakov 2018 Nat Commun,medium,
+PFKFB3,response,none,Glycolysis regulator induced by hypoxia/inflammation; metabolic response.,,medium,
+SIRPB1,response,none,Myeloid activating receptor; infiltration marker.,,low,
+TLR1,unclear,none,TLR2 co-receptor; no robust IBD causal evidence.,,low,
+SP110,response,none,ISG adjacent to SP140 Crohn's locus (2q37); not itself implicated.,,medium,
+NECTIN2,unclear,none,CD226/TIGIT ligand; no direct IBD evidence.,,low,
+CSNK2B,unclear,none,Casein kinase 2 subunit in MHC class III region; no IBD evidence.,,low,
+LIMK2,unclear,none,Actin-regulatory kinase; no IBD evidence.,,low,
+TNFRSF12A,driver,experimental,TWEAK/Fn14 pathway promotes TNBS colitis and epithelial damage in mice.,Dohi 2009 Gastroenterology,medium,
+PLA2G7,response,none,Lp-PLA2; macrophage-derived inflammation marker.,,low,
+USP15,unclear,none,Deubiquitinase; no IBD-specific evidence.,,low,
+IRF7,response,none,Interferon-stimulated transcription factor.,,medium,
+FCGR2A,driver,genetic,UC GWAS: coding variant rs1801274 (H131R) at 1q23.,Asano 2009 Nat Genet (PMID 19915573),high,
+GBP2,response,none,Interferon-stimulated gene.,,medium,
+TNF,driver,clinical,"Target of infliximab, adalimumab, golimumab and certolizumab (approved for IBD). Verified: INFLIXIMAB (an approved drug) targets it and reached PHASE3 in IBD.",Hanauer 2002 Lancet (ACCENT I); NCT NCT02136069,high,amass_trial_verified;also_clinical
+PSME1,response,none,Immunoproteasome activator; IFN-induced.,,medium,
+CD74,response,none,MHC class II invariant chain and MIF receptor; antigen-presentation machinery.,,medium,
+TRIM38,response,none,Interferon-stimulated gene.,,medium,
+WNT5A,unclear,experimental,Wnt5a is required for crypt regeneration after injury; stromal repair factor.,Miyoshi 2012 Science,medium,
+SOCS3,unclear,experimental,STAT3-induced feedback inhibitor; limits intestinal inflammation in mice; marks active disease.,Suzuki 2001 J Exp Med,medium,
+PTPRJ,unclear,none,Receptor tyrosine phosphatase; no IBD-specific evidence.,,low,
+TNFSF11,unclear,genetic,13q14 Crohn's GWAS locus rs2062305 (TNFSF11/RANKL); functional role in gut inflammation unresolved.,Franke 2010 Nat Genet (PMC3299551),medium,
+JAK1,driver,clinical,Upadacitinib and filgotinib (JAK1-selective) and tofacitinib are approved for IBD. Verified: FILGOTINIB (an approved drug) targets it and reached PHASE3 in IBD.,Danese 2022 Lancet (U-ACHIEVE/U-ACCOMPLISH); NCT NCT02914522,high,amass_trial_verified;also_clinical
+CCL19,unclear,none,Lymphoid chemokine marking tertiary lymphoid tissue; no causal IBD evidence.,,low,
+DUSP5,response,none,MAPK feedback phosphatase; immediate-early response.,,low,
+CR1,unclear,none,Complement receptor 1; no IBD-specific evidence.,,low,
+P2RY8,unclear,none,Orphan-like GPCR; no IBD evidence.,,low,
+BICC1,unclear,none,RNA-binding protein; no IBD evidence.,,low,
+PIGR,unclear,experimental,"pIgR-deficient mice reported more susceptible to DSS colitis; epithelial, cytokine-induced; not verified.",,low,
+CCL13,unclear,none,In 17q12 chemokine cluster near CCL2/CCL7 locus; not a named candidate.,,low,
+ROR2,unclear,none,WNT5A co-receptor; no direct IBD evidence.,,low,
+IFIH1,driver,genetic,MDA5: IBD GWAS signal maps to IFIH1 coding variants; also an interferon-stimulated gene.,Sazonovs 2022 Nat Genet (PMC9700438),medium,
+LDLR,unclear,none,LDL receptor; no IBD evidence.,,low,
+RARRES3,response,none,Interferon-stimulated gene (PLAAT4).,,medium,
+NEK6,unclear,none,Mitotic kinase; no IBD evidence.,,low,
+C1RL,response,none,Complement C1r-like; stromal/acute-phase response.,,medium,
+DTX3L,response,none,Interferon-stimulated gene (PARP9 partner).,,medium,
+ADRM1,unclear,none,Proteasome ubiquitin receptor; housekeeping.,,low,
+GALK1,unclear,none,Galactokinase; housekeeping metabolism.,,low,
+PDE4A,driver,clinical,PDE4 family member inhibited by apremilast/tetomilast (phase 2 UC); PDE4B/D considered the main immune isoforms.,PMID 17241861; NCT02289417,medium,
+PDE1C,unclear,none,Calcium/calmodulin phosphodiesterase; no IBD evidence.,,low,
+STK38L,unclear,none,NDR2 kinase; no IBD evidence.,,low,
+HCAR2,driver,experimental,GPR109A (butyrate/niacin receptor) deficiency increases colitis and colon cancer susceptibility; protective (agonism).,Singh 2014 Immunity,medium,
+ERRFI1,unclear,genetic,Lies within 1p36 IBD locus rs35675666 (listed gene TNFRSF9); candidacy unproven; position from memory.,Jostins 2012 Nature doi:10.1038/nature11582,low,
+BMP2,unclear,none,BMP ligand; no IBD-specific causal evidence.,,low,
+CXCR1,unclear,genetic,UC GWAS locus IL8RA-IL8RB (CXCR1/CXCR2); neutrophil IL-8 receptor.,Anderson 2011 Nat Genet (PMID 21297633),medium,
+PPA1,unclear,none,Inorganic pyrophosphatase; housekeeping.,,low,
+TMTC1,unclear,none,ER O-mannosyltransferase; no IBD evidence.,,low,
+FFAR2,unclear,clinical,"GPR43: knockout mice show conflicting colitis phenotypes; antagonist GLPG0974 tested in phase 2 UC, efficacy not established.",Maslowski 2009 Nature; NCT01829321,medium,
+IL31RA,unclear,none,Pairs with OSMR for IL-31; adjacent to IL6ST at 5q11; no direct IBD evidence.,,low,
+INHBA,driver,experimental,Activin A: follistatin (activin antagonist) ameliorated mouse colitis; fibroblast-derived.,Dohi 2005 Gastroenterology,medium,
+TMEM158,unclear,none,Ras-induced membrane protein; no IBD evidence.,,low,
+LTBR,unclear,genetic,12p13 Crohn's locus rs7954567 (CD27/TNFRSF1A/LTBR); LT-beta-R signalling both pathogenic and protective in models.,Liu 2015 Nat Genet (PMC4881818),medium,
+ACSL4,response,none,Lipid metabolism/ferroptosis enzyme; metabolic response.,,low,
+STAT3,driver,genetic,17q21 STAT3 GWAS locus; downstream of IL-6/IL-23/OSM and JAK inhibitors; epithelial STAT3 is protective.,Barrett 2008 Nat Genet (PMC2574810),high,also_clinical
+IL23R,driver,genetic,1p31 locus; protective coding variant R381Q; pathway targeted by approved anti-IL-23 antibodies.,Duerr 2006 Science,high,not_in_list
+IL23A,driver,clinical,"p19 subunit targeted by risankizumab, mirikizumab and guselkumab (approved for IBD). Verified: RISANKIZUMAB (an approved drug) targets it and reached PHASE3 in IBD.",D'Haens 2022 Lancet (ADVANCE/MOTIVATE); NCT NCT07071519,high,not_in_list;amass_trial_verified;also_clinical
+IL12B,driver,genetic,5q33 GWAS locus; p40 subunit targeted by ustekinumab (approved CD and UC). Verified: RISANKIZUMAB (an approved drug) targets it and reached PHASE3 in IBD.,Anderson 2011 Nat Genet (PMID 21297633); Feagan 2016 N Engl J Med; NCT NCT07071519,high,not_in_list;amass_trial_verified;also_clinical
+ITGA4,driver,clinical,"Alpha4 integrin targeted by natalizumab (CD) and, as alpha4beta7, vedolizumab (CD and UC). Verified: VEDOLIZUMAB (an approved drug) targets it and reached PHASE3 in IBD.",Feagan 2013 N Engl J Med (GEMINI 1); NCT NCT00783718,high,not_in_list;amass_trial_verified;also_clinical
+ITGB7,driver,clinical,Beta7 integrin: vedolizumab (alpha4beta7) approved; etrolizumab gave mixed phase 3 results. Verified: VEDOLIZUMAB (an approved drug) targets it and reached PHASE3 in IBD.,Feagan 2013 N Engl J Med (GEMINI 1); NCT NCT00783718,high,not_in_list;amass_trial_verified;also_clinical
+MADCAM1,driver,clinical,Gut endothelial addressin for alpha4beta7; anti-MAdCAM ontamalimab effective in phase 2 UC (TURANDOT). Verified: ONTAMALIMAB targets it and reached PHASE3 in IBD.,Vermeire 2017 Lancet; NCT NCT03566823,high,not_in_list;amass_trial_verified
+S1PR1,driver,clinical,Target of ozanimod and etrasimod (approved for UC). Verified: ETRASIMOD (an approved drug) targets it and reached PHASE3 in IBD.,Sandborn 2021 N Engl J Med (True North); NCT NCT04176588,high,not_in_list;amass_trial_verified;also_clinical
+ATG16L1,driver,genetic,Crohn's coding risk variant T300A; autophagy/Paneth cell function.,Hampe 2007 Nat Genet,high,not_in_list
+IRGM,driver,genetic,5q33 Crohn's locus; autophagy gene.,Parkes 2007 Nat Genet,high,not_in_list
+CARD9,driver,genetic,9q34 locus; common risk and rare protective splice variants.,Rivas 2011 Nat Genet,high,not_in_list
+IL10RA,driver,genetic,Monogenic infantile-onset IBD (loss-of-function; protective pathway).,Glocker 2009 N Engl J Med,high,not_in_list
+IL10RB,driver,genetic,Monogenic infantile-onset IBD; also at 21q22 GWAS locus.,Glocker 2009 N Engl J Med,high,not_in_list
+XIAP,driver,genetic,X-linked XIAP deficiency causes severe early-onset Crohn's-like disease.,Worthey 2011 Genet Med,high,not_in_list
+SMAD7,unclear,clinical,Mongersen (SMAD7 antisense) failed phase 3 in Crohn's after positive phase 2; GWAS locus 18q21. Verified: MONGERSEN SODIUM targets it and reached PHASE3 in IBD.,Sands 2020 Am J Gastroenterol; NCT EUCTR2015-001925-18-HU,high,not_in_list;amass_trial_verified
+MMP9,unclear,clinical,Anti-MMP9 andecaliximab ineffective in phase 2 Crohn's and phase 2/3 UC (futility).,Schreiber 2018 J Crohns Colitis; NCT02520284,high,not_in_list
+IL6,driver,clinical,Anti-IL-6 PF-04236921 induced response in phase 2 Crohn's (ANDANTE) with GI perforation signal.,Danese 2019 Gut,medium,not_in_list
+IL22,unclear,clinical,Epithelial-protective cytokine; IL-22Fc (efmarodocokin alfa) tested in phase 2 UC; outcome not verified.,,low,not_in_list
+IL1RL2,unclear,clinical,IL-36 receptor: spesolimab tested in phase 2 UC; development in UC discontinued.,NCT03482635,medium,not_in_list
+RIPK1,driver,genetic,RIPK1 deficiency causes early-onset IBD; RIPK1 inhibitor GSK2982772 showed no efficacy in phase 2 UC.,Cuchet-Lourenco 2018 Science; Weisel 2021 BMJ Open Gastroenterol,medium,not_in_list
+PTPN2,driver,genetic,18p11 GWAS locus; loss of function enhances cytokine/JAK-STAT signalling.,WTCCC 2007 Nature,high,not_in_list
+PTPN22,driver,genetic,1p13 locus; R620W is protective for Crohn's.,Barrett 2008 Nat Genet (PMC2574810),high,not_in_list
+HNF4A,driver,genetic,20q13 UC GWAS locus; epithelial barrier transcription factor.,Barrett 2009 Nat Genet,high,not_in_list
+FUT2,driver,genetic,Non-secretor status associated with Crohn's (19q13).,Franke 2010 Nat Genet (PMC3299551),high,not_in_list
+MST1,driver,genetic,3p21 locus; coding variant R689C associated with IBD.,Goyette 2008 Mucosal Immunol,medium,not_in_list
+NFKB1,driver,genetic,4q24 IBD GWAS locus; NF-kB p105/p50.,Jostins 2012 Nature doi:10.1038/nature11582,medium,not_in_list
+SMAD3,driver,genetic,15q22 Crohn's GWAS locus; TGF-beta signalling and fibrosis.,Franke 2010 Nat Genet (PMC3299551),high,not_in_list
+CYBB,driver,genetic,X-linked CGD causes Crohn's-like colitis; hypomorphic variants in VEO-IBD.,Dhillon 2014 Gastroenterology,medium,not_in_list
+NCF4,driver,genetic,22q12 Crohn's GWAS locus; NADPH oxidase p40phox.,Rioux 2007 Nat Genet,high,not_in_list
+FOXP3,driver,genetic,IPEX syndrome: Treg deficiency with severe enteropathy.,Bennett 2001 Nat Genet,high,not_in_list
+CTLA4,driver,genetic,CTLA4 haploinsufficiency causes enteropathy; anti-CTLA4 therapy induces colitis (protective checkpoint).,Kuehn 2014 Science,high,not_in_list
+CSF2,driver,clinical,GM-CSF is protective: neutralising autoantibodies associate with Crohn's; sargramostim tested in Crohn's trials.,Korzenik 2005 N Engl J Med,medium,not_in_list
+IL11,driver,experimental,Inflammatory fibroblast IL11 associates with anti-TNF resistance; pro-fibrotic stromal cytokine.,Smillie 2019 Cell,medium,not_in_list
+TTC7A,driver,genetic,TTC7A deficiency causes very-early-onset IBD with epithelial defects.,Avitzur 2014 Gastroenterology,high,not_in_list
+IL1A,driver,experimental,Epithelial IL-1alpha drives colitis in mice; IL-1 activates inflammatory fibroblasts in non-responders. Verified: LUTIKIZUMAB targets it and reached PHASE2 in IBD.,Bersudsky 2014 Gut; Friedrich 2021 Nat Med; NCT NCT06548542,high,not_in_list;amass_trial_verified
+GPR35,driver,genetic,2q37 locus with coding variant T108M associated with UC and PSC.,Ellinghaus 2013 Hepatology,medium,not_in_list
+LACC1,driver,genetic,13q14 Crohn's locus (C13orf31); biallelic variants cause early-onset Crohn's.,Patel 2014 Gut,medium,not_in_list
+PDE4D,driver,clinical,"PDE4 isoform inhibited by apremilast (phase 2 UC, NCT02289417).",NCT02289417,medium,not_in_list
+TNFRSF25,driver,clinical,"DR3, receptor for TL1A (target of tulisokibart/duvakitug); TL1A overexpression drives small-intestinal inflammation in mice.",Meylan 2011 Mucosal Immunol,medium,not_in_list
+IL18RAP,driver,genetic,Lead gene at 2q12 IBD locus rs917997.,Jostins 2012 Nature doi:10.1038/nature11582,high,not_in_list
+IKBKG,driver,genetic,NEMO deficiency causes colitis in patients; epithelial NEMO deletion causes spontaneous colitis in mice.,Nenci 2007 Nature,high,not_in_list
+DDB1,driver,clinical,"THALIDOMIDE (an approved drug) targets it and reached PHASE3 in IBD, COMPLETED.",NCT NCT00720538,high,amass_trial_verified;also_clinical
+CUL4A,driver,clinical,"THALIDOMIDE (an approved drug) targets it and reached PHASE3 in IBD, COMPLETED.",NCT NCT00720538,high,amass_trial_verified;also_clinical
+RBX1,driver,clinical,"THALIDOMIDE (an approved drug) targets it and reached PHASE3 in IBD, COMPLETED.",NCT NCT00720538,high,amass_trial_verified;also_clinical
+PPAT,driver,clinical,"AZATHIOPRINE (an approved drug) targets it and reached PHASE3 in IBD, UNKNOWN.",NCT EUCTR2013-001503-37-DK,high,amass_trial_verified;also_clinical
+XDH,driver,clinical,"ALLOPURINOL (an approved drug) targets it and reached PHASE3 in IBD, UNKNOWN.",NCT EUCTR2013-001503-37-DK,high,amass_trial_verified;also_clinical
+ALOX5,driver,clinical,"MESALAMINE (an approved drug) targets it and reached PHASE3 in IBD, TERMINATED.",NCT NCT00984568,high,amass_trial_verified;also_clinical
+BMX,driver,clinical,"RITLECITINIB (an approved drug) targets it and reached PHASE3 in IBD, UNKNOWN.",NCT EUCTR2021-003702-42-ES,high,amass_trial_verified;also_clinical
+TEC,driver,clinical,"RITLECITINIB (an approved drug) targets it and reached PHASE3 in IBD, UNKNOWN.",NCT EUCTR2021-003702-42-ES,high,amass_trial_verified;also_clinical
+TXK,driver,clinical,"RITLECITINIB (an approved drug) targets it and reached PHASE3 in IBD, UNKNOWN.",NCT EUCTR2021-003702-42-ES,high,amass_trial_verified;also_clinical
+CD3G,driver,clinical,"FORALUMAB targets it and reached PHASE1 in IBD, WITHDRAWN.",NCT NCT05028946,high,amass_trial_verified
+CD3D,driver,clinical,"FORALUMAB targets it and reached PHASE1 in IBD, WITHDRAWN.",NCT NCT05028946,high,amass_trial_verified

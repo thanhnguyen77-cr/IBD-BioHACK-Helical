@@ -1,0 +1,42 @@
+drug,status,ibd_approved,n_records,match_field,match_text
+Adalimumab,ok,True,8,FDA:therapeuticIndication,11 DESCRIPTION Adalimumab-atto is a tumor necrosis factor blocker. Adalimumab-atto is a recombinant human IgG1 monoclonal antibody with human derived heavy and light chai
+Aldesleukin,ok,False,8,,
+Allopurinol,ok,False,8,,
+Allopurinol Sodium,ok,False,8,,
+Azathioprine,ok,True,8,EMA:therapeuticIndication,"Jayempi is indicated in combination with other immunosuppressive agents for the prophylaxis of transplant rejection in patients receiving allogenic kidney, liver, heart, "
+Briakinumab,ok,False,7,,
+Certolizumab Pegol,ok,True,8,FDA:therapeuticIndication,"11 DESCRIPTION Certolizumab pegol is a TNF blocker. CIMZIA is a recombinant, humanized antibody Fab' fragment, with specificity for human tumor necrosis factor alpha (TNF"
+Daclizumab,ok,False,8,,
+Deucravacitinib,ok,False,3,,
+Etrasimod,ok,True,3,FDA:therapeuticIndication,"11 DESCRIPTION VELSIPITY contains etrasimod, a sphingosine 1-phosphate (S1P) receptor modulator, supplied as etrasimod arginine. Etrasimod arginine is a white, off-white "
+Etrasimod Arginine,ok,True,8,FDA:therapeuticIndication,"11 DESCRIPTION VELSIPITY contains etrasimod, a sphingosine 1-phosphate (S1P) receptor modulator, supplied as etrasimod arginine. Etrasimod arginine is a white, off-white "
+Filgotinib,ok,True,4,EMA:therapeuticIndication,"Rheumatoid arthritisJyseleca is indicated for the treatment of moderate to severe active rheumatoid arthritis in adult patients who have responded inadequately to, or who"
+Filgotinib Maleate,ok,True,8,EMA:therapeuticIndication,"Rheumatoid arthritisJyseleca is indicated for the treatment of moderate to severe active rheumatoid arthritis in adult patients who have responded inadequately to, or who"
+Golimumab,ok,True,7,FDA:therapeuticIndication,11 DESCRIPTION Golimumab is a human IgG1κ monoclonal antibody specific for human tumor necrosis factor alpha (TNFα) that exhibits multiple glycoforms with molecular masse
+Guselkumab,ok,True,8,FDA:therapeuticIndication,"11 DESCRIPTION Guselkumab, an interleukin-23 antagonist, is a human immunoglobulin G1 lambda (IgG1λ) monoclonal antibody. Guselkumab is produced in a mammalian cell line "
+Infliximab,ok,True,8,FDA:therapeuticIndication,"11 DESCRIPTION Infliximab-abda, a tumor necrosis factor (TNF) blocker, is a chimeric IgG1κ monoclonal antibody (composed of human constant and murine variable regions). I"
+Mesalamine,ok,True,8,FDA:therapeuticIndication,"Each DELZICOL (mesalamine) delayed-release capsule for oral administration contains four 100 mg tablets of
+mesalamine, an aminosalicylate. DELZICOL (mesalamine) delayed-r"
+Methotrexate,ok,True,8,EMA:therapeuticIndication,"Nordimet is indicated for the treatment of:  active rheumatoid arthritis in adult patients, polyarthritic forms of severe, active juvenile idiopathic arthritis (JIA), whe"
+Mirikizumab,ok,True,4,FDA:therapeuticIndication,11 DESCRIPTION Mirikizumab-mrkz is a humanized immunoglobulin G4 (IgG4) variant monoclonal antibody that is directed against the p19 subunit of IL-23 and does not bind IL
+Natalizumab,ok,True,8,FDA:therapeuticIndication,11 DESCRIPTION Natalizumab-sztn is a recombinant humanized IgG4ĸ monoclonal antibody produced in a Chinese hamster ovary (CHO) mammalian cell expression system. Natalizum
+Ozanimod,ok,True,5,FDA:therapeuticIndication,"11 DESCRIPTION ZEPOSIA contains ozanimod, a sphingosine 1-phosphate receptor modulator and is supplied as ozanimod hydrochloride (HCl). The chemical name of ozanimod HCl "
+Ozanimod Hydrochloride,ok,True,8,FDA:therapeuticIndication,"11 DESCRIPTION ZEPOSIA contains ozanimod, a sphingosine 1-phosphate receptor modulator and is supplied as ozanimod hydrochloride (HCl). The chemical name of ozanimod HCl "
+Ponesimod,ok,False,4,,
+Prednisolone,ok,False,8,,
+Prednisone,ok,False,8,,
+Risankizumab,ok,True,8,FDA:therapeuticIndication,"11 DESCRIPTION Risankizumab-rzaa, an interleukin-23 (IL-23) antagonist, is a humanized immunoglobulin G1 (IgG1) monoclonal antibody. Risankizumab-rzaa is produced by reco"
+Ritlecitinib,ok,False,3,,
+Ritlecitinib Tosylate,ok,False,8,,
+Tacrolimus,ok,False,8,,
+Teduglutide,ok,False,3,,
+Thalidomide,ok,False,8,,
+Tofacitinib,ok,True,8,FDA:therapeuticIndication,"11 DESCRIPTION XELJANZ (tofacitinib) tablets, XELJANZ XR (tofacitinib) extended-release tablets and XELJANZ (tofacitinib) oral solution are formulated with the citrate sa"
+Tofacitinib Citrate,ok,True,8,FDA:therapeuticIndication,"11 DESCRIPTION XELJANZ (tofacitinib) tablets, XELJANZ XR (tofacitinib) extended-release tablets and XELJANZ (tofacitinib) oral solution are formulated with the citrate sa"
+Upadacitinib,ok,True,8,FDA:therapeuticIndication,"11 DESCRIPTION RINVOQ and RINVOQ LQ are formulated with upadacitinib, a JAK inhibitor. Upadacitinib has the following chemical name: (3 S ,4 R )-3-Ethyl-4-(3 H -imidazo[1"
+Ustekinumab,ok,True,8,FDA:therapeuticIndication,"11. DESCRIPTION Ustekinumab-stba, a human IgG1κ monoclonal antibody, is a human interleukin-12 and -23 antagonist. Using DNA recombinant technology, ustekinumab-stba is p"
+Vedolizumab,ok,True,8,FDA:therapeuticIndication,"11 DESCRIPTION Vedolizumab, an integrin receptor antagonist, is a humanized IgG 1 monoclonal antibody produced in Chinese hamster ovary cells that binds to the human α4β7"
+Budesonide,ok,True,1,therapeuticIndication (verified by hand against the FDA label),indicated for ulcerative colitis
+Sulfasalazine,ok,True,1,therapeuticIndication (verified by hand against the FDA label),indicated for ulcerative colitis
+Balsalazide,ok,True,1,therapeuticIndication (verified by hand against the FDA label),indicated for ulcerative colitis
+Olsalazine,ok,True,1,therapeuticIndication (verified by hand against the FDA label),indicated for ulcerative colitis

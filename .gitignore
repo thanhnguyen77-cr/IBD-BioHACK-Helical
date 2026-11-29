@@ -1,1 +1,19 @@
+# Source atlas and large intermediates: not ours to redistribute, and too large for a method repo.
+*.h5ad
+*.npy
+*.h5
+__pycache__/
+*.pyc
 
+# Per-cell observation tables and full-transcriptome matrices (23-39 MB each)
+results/*_obs*.csv
+results/components.csv
+results/gene_annotation.csv
+results/replication_*.csv
+results/disc_*.csv
+
+# Superseded list versions kept locally during development
+results/top100_v*.csv
+results/top100_ab*.csv
+results/top100_T_*.csv
+results/all_ranked_*.csv

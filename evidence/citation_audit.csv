@@ -1,0 +1,101 @@
+gene,source,status,record
+OSMR,Liu 2015 Nat Genet (PMC4881818); West 2017 Nat Med,no identifier,
+TNFRSF1A,Liu 2015 Nat Genet (PMC4881818),no identifier,
+IL1B,Friedrich 2021 Nat Med doi:10.1038/s41591-021-0152,"NCT verified, IBD trial",Study of Targeted Therapies for the Treatment of Adult Participants Wi
+IL2RA,Franke 2010 Nat Genet (PMC3299551); Van Assche 200,PMID verified,"Daclizumab, a humanised monoclonal antibody to the interleukin 2 recep"
+PTGS2,Morteau 2000 J Clin Invest; NCT NCT00984568,"NCT verified, IBD trial",Conventional Step-Up Versus Infliximab Monotherapy in Patients With Ul
+IL6ST,Zhang 2023 JAMA (jamanetwork.com/journals/jama/art,no identifier,
+IL7R,Anderson 2011 Nat Genet (PMID 21297633); NCT048820,PMID verified,"Meta-analysis identifies 29 additional ulcerative colitis risk loci, i"
+CD40,Jostins 2012 Nature doi:10.1038/nature11582; Kasra,no identifier,
+VCAM1,Sandborn 2005 N Engl J Med (ENACT),no identifier,
+IL7,Watanabe 1998 J Exp Med; NCT04882007,"NCT verified, IBD trial",Study of OSE-127 vs Placebo in Patients With Moderate to Severe Active
+JAK2,Anderson 2011 Nat Genet (PMID 21297633); NCT NCT02,PMID verified,"Meta-analysis identifies 29 additional ulcerative colitis risk loci, i"
+JAK3,Sandborn 2017 N Engl J Med (OCTAVE); PMID 36623678,PMID verified,Oral Ritlecitinib and Brepocitinib for Moderate-to-Severe Ulcerative C
+S1PR4,Sandborn 2023 Lancet (ELEVATE UC); NCT NCT04176588,"NCT verified, IBD trial",A Phase 3 Study of Etrasimod in Subjects With Moderately to Severely A
+FKBP1A,ECCO therapeutic guidance; textbook pharmacology; ,"NCT verified, IBD trial",Vedolizumab Monotherapy Vs Combination Therapy With Tacrolimus in UC
+STAT3,Barrett 2008 Nat Genet (PMC2574810),no identifier,
+TNFRSF1B,Hanauer 2002 Lancet (ACCENT I),no identifier,
+PDE4B,PMID 17241861; NCT02289417,PMID verified,"A randomized, placebo-controlled, phase II study of tetomilast in acti"
+MAP3K8,Hedl 2016 Gut 65:1799; NCT06029972,"NCT verified, IBD trial",Study of Tilpisertib Fosmecarbil in Participants With Moderately to Se
+IL10RB,Glocker 2009 N Engl J Med,no identifier,
+RIPK2,Jostins 2012 Nature doi:10.1038/nature11582; heali,no identifier,
+NCF2,Muise 2012 Gut (PMC3806486),no identifier,
+IL1RN,ISRCTN43717130,no identifier,
+TNF,Hanauer 2002 Lancet (ACCENT I); NCT NCT02136069,"NCT verified, IBD trial",A Study Comparing the Efficacy and Safety of Etrolizumab to Infliximab
+OSM,West 2017 Nat Med doi:10.1038/nm.4307; NCT06137183,"NCT verified, IBD trial","A Study to Evaluate the Efficacy, Safety, and Pharmacokinetics of Vixa"
+IL17RA,Targan 2016 Am J Gastroenterol,no identifier,
+ITK,NCT EUCTR2021-003702-42-ES,no identifier,
+TNFSF15,Yamazaki 2005 Hum Mol Genet; hcplive.com/view/tuli,no identifier,
+IL12RB1,Feagan 2016 N Engl J Med (UNITI),no identifier,
+TRIM22,Li 2016 Gastroenterology (PMID 26836588),PMID verified,Variants in TRIM22 That Affect NOD2 Signaling Are Associated With Very
+LRRK2,Hui 2018 Sci Transl Med; jci.org/articles/view/190,no identifier,
+GPR183,Jostins 2012 Nature doi:10.1038/nature11582; Emgar,no identifier,
+TGFB1,Kotlarz 2018 Nat Genet (PMID 29483653),PMID verified,Human TGF-β1 deficiency causes severe inflammatory bowel disease and e
+IL23A,D'Haens 2022 Lancet (ADVANCE/MOTIVATE); NCT NCT070,"NCT verified, IBD trial",A Study to Learn More About How Risankizumab Works in Young Participan
+IL27,Imielinski 2009 Nat Genet (PMID 19915574),PMID verified,Common variants at five new loci associated with early-onset inflammat
+ICAM1,PMID 28670932; Franke 2010 Nat Genet (PMC3299551),PMID verified,Alicaforsen for the treatment of inflammatory bowel disease
+ITGA4,Feagan 2013 N Engl J Med (GEMINI 1); NCT NCT007837,"NCT verified, IBD trial",Study of Vedolizumab (MLN0002) in Patients With Moderate to Severe Ulc
+CD80,Sandborn 2012 Gastroenterology (PMID 22504093),PMID verified,Abatacept for Crohn's disease and ulcerative colitis
+CXCL6,NCT06598943,"NCT verified, IBD trial",A Study of Eltrekibart and Mirikizumab in Adult Patients With Moderate
+TYK2,Franke 2010 Nat Genet (PMC3299551); PMC12137900; N,"NCT verified, IBD trial",Study to Evaluate the Efficacy and Safety of Filgotinib in the Inducti
+IL2RG,Sandborn 2017 N Engl J Med (OCTAVE); NCT NCT000730,"NCT verified, IBD trial",Humanized Anti-IL-2 Receptor Monoclonal Antibody in Moderate-to-severe
+CD3G,NCT NCT05028946,"NCT verified, IBD trial",A Study of Oral Foralumab in Participants With Moderate to Severely Ac
+NLRC4,Romberg 2014 Nat Genet; Canna 2014 Nat Genet,no identifier,
+CD3D,NCT NCT05028946,"NCT verified, IBD trial",A Study of Oral Foralumab in Participants With Moderate to Severely Ac
+ADM,Kita 2021 J Gastroenterol (PMID 33140199),PMID verified,"Adrenomedullin for steroid-resistant ulcerative colitis: a randomized,"
+IL2RB,Zhang 2019 J Exp Med; NCT NCT00073047,"NCT verified, IBD trial",Humanized Anti-IL-2 Receptor Monoclonal Antibody in Moderate-to-severe
+CASP8,Lehle 2019 Gastroenterology; Gunther 2011 Nature,no identifier,
+SP140,Mehta 2017 Sci Immunol; Franke 2010 Nat Genet (PMC,no identifier,
+ADAM17,Blaydon 2011 N Engl J Med,no identifier,
+CCL2,Franke 2010 Nat Genet (PMC3299551),no identifier,
+CSF2RB,Chuang 2016 Gastroenterology (PMC5037012),no identifier,
+CCR7,Sazonovs 2022 Nat Genet (PMC9700438),no identifier,
+FCGR2A,Asano 2009 Nat Genet (PMID 19915573),PMID verified,A genome-wide association study identifies three new susceptibility lo
+CD86,Sandborn 2012 Gastroenterology (PMID 22504093),PMID verified,Abatacept for Crohn's disease and ulcerative colitis
+CCR6,Barrett 2008 Nat Genet (PMC2574810),no identifier,
+XDH,NCT EUCTR2013-001503-37-DK,no identifier,
+IL6,Danese 2019 Gut,no identifier,
+IL23R,Duerr 2006 Science,no identifier,
+CXCL1,Shea-Donohue 2008 Innate Immun (PMC2614619); NCT06,"NCT verified, IBD trial",A Study of Eltrekibart and Mirikizumab in Adult Patients With Moderate
+PRDM1,Ellinghaus 2013 Gastroenterology; Anderson 2011 Na,PMID verified,"Meta-analysis identifies 29 additional ulcerative colitis risk loci, i"
+PPARG,Lewis 2008 Gastroenterology; Rousseaux 2005 J Exp ,"NCT verified, IBD trial",Conventional Step-Up Versus Infliximab Monotherapy in Patients With Ul
+IL18RAP,Jostins 2012 Nature doi:10.1038/nature11582,no identifier,
+PDE4A,PMID 17241861; NCT02289417,PMID verified,"A randomized, placebo-controlled, phase II study of tetomilast in acti"
+RORC,de Lange Nat Genet 2017,no identifier,
+TNFAIP3,Jostins 2012 Nature doi:10.1038/nature11582,no identifier,
+PIM3,Franke 2010 Nat Genet (PMID 20228798); Anderson 20,PMID verified,Genome-wide association study for ulcerative colitis identifies risk l
+PTPN2,WTCCC 2007 Nature,no identifier,
+GPR65,Lassen 2016 Immunity,no identifier,
+IL17RC,Hueber 2012 Gut; Targan 2016 Am J Gastroenterol,no identifier,
+JAK1,Danese 2022 Lancet (U-ACHIEVE/U-ACCOMPLISH); NCT N,"NCT verified, IBD trial",Study to Evaluate the Efficacy and Safety of Filgotinib in the Inducti
+ITGB2,Uhlig 2014 Gastroenterology 147:990,no identifier,
+ITGAL,de Lange 2017 Nat Genet (PMC5289481); James 2011 D,no identifier,
+IL10,Franke 2010 Nat Genet (PMC3299551); Glocker 2010 L,no identifier,
+IL18R1,Jostins 2012 Nature doi:10.1038/nature11582; Nowar,no identifier,
+ZAP70,Front Immunol 2022;13:1026511,no identifier,
+SLC39A8,Li 2016 Gastroenterology; Nakata 2020 Proc Natl Ac,no identifier,
+IL4R,Danese 2015 Gut; Reinisch 2015 Gut 64:894,no identifier,
+CUL4A,NCT NCT00720538,"NCT verified, IBD trial",Thalidomide in Pediatric Inflammatory Bowel Diseases.
+PTGER4,Libioulle 2007 PLoS Genet; Kabashima 2002 J Clin I,no identifier,
+NFKB1,Jostins 2012 Nature doi:10.1038/nature11582,no identifier,
+IL1A,Bersudsky 2014 Gut; Friedrich 2021 Nat Med; NCT NC,"NCT verified, IBD trial",Study of Targeted Therapies for the Treatment of Adult Participants Wi
+IL12B,Anderson 2011 Nat Genet (PMID 21297633); Feagan 20,PMID verified,"Meta-analysis identifies 29 additional ulcerative colitis risk loci, i"
+ITGA2,NCT01659138; EudraCT 2012-002013-19,"NCT verified, IBD trial",Efficacy and Safety of SAR339658 in Patients With Moderate to Severe U
+S1PR5,Sandborn 2021 N Engl J Med (True North); NCT NCT04,"NCT verified, IBD trial",A Phase 3 Study of Etrasimod in Subjects With Moderately to Severely A
+RBX1,NCT NCT00720538,"NCT verified, IBD trial",Thalidomide in Pediatric Inflammatory Bowel Diseases.
+DDB1,NCT NCT00720538,"NCT verified, IBD trial",Thalidomide in Pediatric Inflammatory Bowel Diseases.
+PPAT,NCT EUCTR2013-001503-37-DK,no identifier,
+CXCR2,Anderson 2011 Nat Genet (PMID 21297633); PMC754010,PMID verified,"Meta-analysis identifies 29 additional ulcerative colitis risk loci, i"
+CRBN,Lazzerini 2013 JAMA; NCT NCT00720538,"NCT verified, IBD trial",Thalidomide in Pediatric Inflammatory Bowel Diseases.
+CYBB,Dhillon 2014 Gastroenterology,no identifier,
+ALOX5,NCT NCT00984568,"NCT verified, IBD trial",Conventional Step-Up Versus Infliximab Monotherapy in Patients With Ul
+ITGB1,Sandborn 2005 N Engl J Med (ENACT); NCT NCT0007861,"NCT verified, IBD trial",A Clinical Trial of Natalizumab in Individuals With Moderately to Seve
+CD3E,Sandborn 2010 Gut; NCT NCT00502294,"NCT verified, IBD trial","A Phase 3, Randomized, Double-Blind, Placebo-Controlled, Multicenter S"
+TEC,NCT EUCTR2021-003702-42-ES,no identifier,
+ITGB7,Feagan 2013 N Engl J Med (GEMINI 1); NCT NCT007837,"NCT verified, IBD trial",Study of Vedolizumab (MLN0002) in Patients With Moderate to Severe Ulc
+BTK,Uhlig 2014 Gastroenterology 147:990; NCT EUCTR2021,no identifier,
+SMAD7,Sands 2020 Am J Gastroenterol; NCT EUCTR2015-00192,no identifier,
+S1PR1,Sandborn 2021 N Engl J Med (True North); NCT NCT04,"NCT verified, IBD trial",A Phase 3 Study of Etrasimod in Subjects With Moderately to Severely A
+PDE4D,NCT02289417,"NCT verified, IBD trial",Efficacy and Safety Study of Apremilast to Treat Active Ulcerative Col
+TXK,NCT EUCTR2021-003702-42-ES,no identifier,
+NR3C1,Truelove 1955 Br Med J; NCT NCT00984568,"NCT verified, IBD trial",Conventional Step-Up Versus Infliximab Monotherapy in Patients With Ul
