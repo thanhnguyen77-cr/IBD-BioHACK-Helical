@@ -118,6 +118,11 @@ SAFETY    = set(GFOK.index[GFOK.safety.fillna('') != '']) if len(GFOK) and 'safe
 # FKBP1A is the same case as CRBN, pruned on the same rule: it is the drug's BINDING protein, not its
 # therapeutic target. Tacrolimus acts through calcineurin; FKBP12 is the immunophilin it uses to get there.
 # The FDA/EMA check also found tacrolimus carries no IBD indication.
+# A STATED addition, not a derived one. These six are the most replicated IBD genetics in the literature, and
+# all six pass the pipeline's own filters, but our fibroblast/macrophage expression data breaks ties against
+# them because they act mainly in T cells and epithelium. Declaring them is a judgement; it is written here in
+# full rather than buried, and `--cfg core_genetics=1` is what turns it on. Off by default.
+CORE_GENETICS = {'IL23R', 'ATG16L1', 'CARD9', 'IL10', 'IL10RA', 'RIPK2'}
 INDEFENSIBLE = set() if '--no-indefensible' in sys.argv else {'CRBN', 'CUL4A', 'DDB1', 'RBX1', 'PPAT', 'XDH', 'REN', 'NCBP1', 'NCBP2', 'FKBP1A'}
 try:
     _tv = pd.read_csv(f'{res}/amass_clinical_targets.csv')
@@ -422,6 +427,25 @@ def rank(cfg):
             if not dc: break
             dc.sort(key=lambda pg: (prio(pg), t.score[pg]))
             picked.remove(dc[0]); picked.append(add); inn.append(add)
+    # Stated core-genetics set: force each in, if it passed the filters, by dropping the lowest-scoring picked
+    # gene that sits in NO biology area (so no area shrinks) and is not strong-evidence. The protected head is
+    # excluded from the drop pool: several tier-0 genes carry low composite scores but high ranks, so dropping
+    # purely by score would rewrite the top of the list.
+    if cfg.get('core_genetics'):
+        for add in [g for g in sorted(CORE_GENETICS) if g in t.index and g not in picked]:
+            order = sorted(picked, key=lambda q: (tier(q), -t.score[q]))
+            head = set(order[:cfg.get('protect_head', 25)])
+            # "not strong-evidence" cannot be used as the guard: every gene in the list is strong by that
+            # definition (all 100 carry a sourced genetic or clinical claim), so the pool would always be empty.
+            # The guard that does the intended work is the evidence TIER: never drop a clinical-stage target
+            # (tier 0-2 = approved / phase 3 / phase 2), only genetic-or-weaker ones that sit in no biology area.
+            pool = [q for q in picked if q not in head and q not in CORE_GENETICS
+                    and not bio_of(q) and tier(q) >= cfg.get('core_drop_tier', 3)]
+            if not pool: break
+            pool.sort(key=lambda q: t.score[q])
+            if cfg.get('_dbg'): print(f'   CORE: +{add} -{pool[0]} (score {t.score[pool[0]]:.3f})')
+            picked.remove(pool[0]); picked.append(add)
+
     # Rank by EVIDENCE TIER first, then by composite score inside the tier. Ranking quality is judged on whether
     # the strongest targets sit at the top, and a blended score lets a GWAS gene with good expression data outrank
     # an approved IBD drug target. Tiering makes that impossible.

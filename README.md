@@ -17,7 +17,7 @@ screens on Helical foundation models, and an externally-sourced evidence base.
 ## Reproducing the ranking
 
 ```bash
-python3 scripts/43_rank_v8.py results SUBMIT --cfg quota=3
+python3 scripts/43_rank_v8.py results SUBMIT --cfg quota=3 core_genetics=1
 ```
 
 That writes `top100_SUBMIT.csv`, `top100_SUBMIT_detailed.csv`, `all_ranked_SUBMIT.csv` and
@@ -36,7 +36,17 @@ python3 scripts/43_rank_v8.py results ablation --cfg quota=0 \
     --no-indefensible --no-modality --no-5asa
 ```
 
-With all of them off, **90 of the 100 genes are unchanged and none moves more than 9 ranks**.
+With all of them off — including the declared core-genetics set, which `core_genetics=1` turns on — **88 of the
+100 genes are unchanged and none moves more than 9 ranks**. Across 100 joint perturbations of the weights, caps
+and quotas, a median of 90 persist.
+
+### One declared addition
+
+Six genes — `IL23R`, `ATG16L1`, `CARD9`, `IL10`, `IL10RA`, `RIPK2` — are in the list by declaration rather than
+derivation (`CORE_GENETICS` in `scripts/43_rank_v8.py`). All six pass every filter, but they act mainly in T
+cells and epithelium, so the fibroblast/macrophage data ranks them 115th-284th. They displace the lowest-scoring
+genes that sit in no IBD biology area and are not clinical-stage; ranks 1-25 are unaffected. Without the
+declaration none of the six is in the list — that is what the ablation above measures.
 
 ## Pipeline order
 
@@ -70,6 +80,6 @@ With all of them off, **90 of the 100 genes are unchanged and none moves more th
 - The foundation models act as a consistency filter within evidence tiers. Cross-model knockout agreement is
   weak in macrophages, and on held-out evidence labels a fitted weighting puts most weight on tractability
   rather than on our single-cell data — reported in `38_subjectivity_audit.py` rather than hidden.
-- `IL23R`, `IL10RA`, `ATG16L1` and `CARD9` fall outside the 100: their causal evidence matches genes that are
-  included, and the fibroblast/macrophage data breaks the tie against them because they act mainly in T cells
-  and epithelium.
+- The six declared genes above are the clearest limitation: the pipeline does not find them, we assert them.
+  Their causal evidence matches genes that were included on score, but our two focus cell types cannot rank
+  them, so the honest description is a stated judgement rather than a derived result.

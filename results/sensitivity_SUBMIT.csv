@@ -1,5 +1,5 @@
 ,genes_shared_with_base_top100
-mechanism caps ON,93
+mechanism caps ON,96
 family cap 3,100
 family cap 6,100
 no family cap,100
@@ -7,17 +7,17 @@ coverage quota 0,95
 coverage quota 5,96
 novel reserve 0,100
 novel reserve 15,99
-literature share of causal pillar 0.5,92
-literature share 0.9,93
+literature share of causal pillar 0.5,93
+literature share 0.9,95
 no pathway-level model term,99
-data pillar: expression change only,88
-data pillar: no specificity,90
+data pillar: expression change only,91
+data pillar: no specificity,93
 data pillar: no ligand-receptor,97
-neutrophil-like arm weight 0.6,98
-model pillar 0.45 (causal 0.15),82
-causal pillar 0.45 (model 0.15),96
-no model pillar,87
-no causal pillar,70
+neutrophil-like arm weight 0.6,99
+model pillar 0.45 (causal 0.15),85
+causal pillar 0.45 (model 0.15),95
+no model pillar,86
+no causal pillar,76
 no literature density,100
 literature density 0.45,100
-tier-driven selection,69
+tier-driven selection,71
