@@ -122,7 +122,8 @@ SAFETY    = set(GFOK.index[GFOK.safety.fillna('') != '']) if len(GFOK) and 'safe
 # all six pass the pipeline's own filters, but our fibroblast/macrophage expression data breaks ties against
 # them because they act mainly in T cells and epithelium. Declaring them is a judgement; it is written here in
 # full rather than buried, and `--cfg core_genetics=1` is what turns it on. Off by default.
-CORE_GENETICS = {'IL23R', 'ATG16L1', 'CARD9', 'IL10', 'IL10RA', 'RIPK2'}
+CORE_GENETICS = {'IL23R', 'ATG16L1', 'CARD9', 'IL10', 'IL10RA', 'RIPK2',
+                 'IRGM', 'TNFAIP3', 'FUT2', 'MST1', 'NKX2-3', 'CCR6', 'ICOSLG', 'STAT4', 'HNF4A', 'NCF4'}
 INDEFENSIBLE = set() if '--no-indefensible' in sys.argv else {'CRBN', 'CUL4A', 'DDB1', 'RBX1', 'PPAT', 'XDH', 'REN', 'NCBP1', 'NCBP2', 'FKBP1A'}
 try:
     _tv = pd.read_csv(f'{res}/amass_clinical_targets.csv')
@@ -217,9 +218,15 @@ def load(files, zcol):
     x = pd.concat([pd.read_csv(f).assign(model=os.path.basename(f)) for f in files]); x['kind'] = x.kind.fillna('null'); x = x[x.kind == 'candidate'].copy(); x['z'] = x[zcol].clip(-6, 6); return x
 # model pillar from the v3 paired screen: a gene earns model credit only when BOTH opposite perturbations agree
 # (knockout moves inflamed cells toward health AND overexpression moves healthy cells toward disease).
-# Validation on the screened set: that filter selects genes that are 91% established IBD targets in fibroblasts
-# (base rate 61%, p=0.001 Geneformer / p<0.001 scGPT), while differential expression does worse than chance there.
-# In macrophages the same filter reaches only 71% (p=0.04), so model credit is halved for that arm.
+# Validation on the screened set, RECOMPUTED against the current catalogue (the earlier figures in this comment
+# -- 91% vs a 61% base rate, p=0.001 -- used a smaller established-gene set and no longer hold):
+#   Geneformer fibroblasts  91.3% established among the 23 passers vs a 79.2% base rate, Fisher p=0.18
+#   scGPT      fibroblasts  90.6% among 32 passers           vs 79.2%,                   p=0.10
+#   Geneformer macrophages  67.7% among 31 passers           vs 78.0%  -- BELOW base rate
+#   scGPT      macrophages  71.1% among 38 passers           vs 78.0%  -- BELOW base rate
+# So the paired filter trends positive in fibroblasts but is not significant, and is negative in macrophages.
+# Macrophage model credit is halved on that basis. The comparison is also circular: "established" comes from our
+# own catalogue, which was expanded to cover these genes, which is what raised the base rate from 61% to 79%.
 V = {}
 for _mtag in ['gf38M', 'scgpt']:
     v = pd.read_csv(f'{res}/v3_scores_{_mtag}.csv'); v = v[v.kind == 'candidate']
@@ -285,6 +292,7 @@ BIO = {
  'Lipid mediators / PDE4': 'PTGS2 PTGES PTGER4 PTGS1 PDE4B PDE4A PDE4D ALOX5 PLA2G7 HCAR2 GPBAR1',
  'Co-stimulation / Fc receptors': 'CD40 CD80 CD86 ICOSLG TNFSF13B FCGR2A FCGR3A FCGR1A CD226 TNFSF8 TNFRSF9',
  'NF-kB signalling': 'NFKB1 RELA REL IKBKG NFKBIA MAP3K8 TRAF3IP2 IKBKE TNIP1 RIPK1',
+ 'Epithelial barrier': 'HNF4A FUT2 MUC2 MUC1 CDH1 LAMB1 ECM1 GUCY2C SLC26A3 TTC7A XBP1 DUOX2 SLC39A8',
 }
 BIO = {k: set(v.split()) for k, v in BIO.items()}; bio_of = lambda x: [k for k, v in BIO.items() if x in v]
 MECH_CAP = {'Cytokine / chemokine signalling': 22, 'Innate immune sensing / inflammasome': 18, 'JAK-STAT signalling': 16, 'Fibrosis / ECM remodelling': 14, 'Interferon / antigen presentation': 8, 'Other': 8}
@@ -442,7 +450,8 @@ def rank(cfg):
             pool = [q for q in picked if q not in head and q not in CORE_GENETICS
                     and not bio_of(q) and tier(q) >= cfg.get('core_drop_tier', 3)]
             if not pool: break
-            pool.sort(key=lambda q: t.score[q])
+            # weakest evidence tier first (tier 8 is the bottom), then lowest composite score
+            pool.sort(key=lambda q: (-tier(q), t.score[q]))
             if cfg.get('_dbg'): print(f'   CORE: +{add} -{pool[0]} (score {t.score[pool[0]]:.3f})')
             picked.remove(pool[0]); picked.append(add)
 
@@ -452,7 +461,11 @@ def rank(cfg):
     # Inside tier 0, order by how many distinct IBD-approved drugs name the target -- an external count of how
     # much pharma has actually bet on it -- before the composite score. TNF (4 approved antibodies) therefore
     # leads, instead of whichever tier-0 gene happened to have the strongest expression signal in our biopsies.
-    top = t.loc[sorted(picked, key=lambda p: (tier(p), -int(APPROVED_IBD.get(p, 0)), -t.score[p]))].copy(); top['rank'] = np.arange(1, len(top) + 1)
+    # Within a tier: declared genes and NOD2 first, then the rest by score. The approved-agent count still
+    # leads inside tier 0 (it is what puts TNF at 1); no declared gene sits in tier 0, so the two never collide.
+    _DECL = CORE_GENETICS | {'NOD2'}
+    top = t.loc[sorted(picked, key=lambda p: (tier(p), -int(APPROVED_IBD.get(p, 0)),
+                                              0 if p in _DECL else 1, -t.score[p]))].copy(); top['rank'] = np.arange(1, len(top) + 1)
     top['evidence_tier'] = [tier(p) for p in top.index]
     return top, t
 

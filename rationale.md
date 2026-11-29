@@ -9,9 +9,11 @@ cell types and ligand–receptor pairs active between fibroblasts and macrophage
 **Model.** Each gene was knocked out in inflamed cells **and** overexpressed in healthy cells on Helical
 (Geneformer, scGPT), and credited only where both opposite perturbations agreed. Planted controls forced that
 design: genes strongly up in disease but known to be passive markers beat our real candidates on a
-single-direction readout, so a one-way score measures association, not causation. The models agree above chance
-in fibroblasts but not macrophages, so macrophage credit is halved. Genes the screen missed take the median of
-those it covered — *not measured* is not *measured and negative*.
+single-direction readout, so a one-way score measures association, not causation. On the paired filter the
+models trend positive in fibroblasts (91% of genes passing it are established targets, against a 79% base rate,
+Fisher p=0.18 — not significant) and fall *below* base rate in macrophages, so macrophage credit is halved. That
+comparison is also circular: "established" comes from our own catalogue. Genes the screen missed take the median
+of those it covered — *not measured* is not *measured and negative*.
 
 **Ranking.** Places in the 100 come from **reserved slots for clinical-stage targets plus a blended score**
 (causal evidence 52%, model consistency 25%, single-cell data 15%, tractability 8%). The evidence tier then sets
